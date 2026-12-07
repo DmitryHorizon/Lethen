@@ -2,7 +2,7 @@
 
 **Windows 11 x64 · Портативная версия · Русский и английский интерфейс**
 
-[**Скачать Lethen 0.19.2**](https://github.com/DmitryHorizon/Lethen/releases/download/v0.19.0/Lethen-0.19.0-portable-win-x64.zip) · [Все выпуски](https://github.com/DmitryHorizon/Lethen/releases) · [Сообщить об ошибке](https://github.com/DmitryHorizon/Lethen/issues)
+[**Скачать Lethen 0.19.2**](https://github.com/DmitryHorizon/Lethen/releases/download/v0.19.2/Lethen-0.19.2-portable-win-x64.zip) · [Все выпуски](https://github.com/DmitryHorizon/Lethen/releases) · [Сообщить об ошибке](https://github.com/DmitryHorizon/Lethen/issues)
 
 Текущий выпуск — публичная предварительная версия.
 
@@ -95,7 +95,7 @@ Lethen — портативный менеджер буфера обмена д�
 
 ## Установка
 
-1. Скачайте **Lethen-0.19.0-portable-win-x64.zip** со [страницы релиза](https://github.com/DmitryHorizon/Lethen/releases/tag/v0.19.0).
+1. Скачайте **Lethen-0.19.2-portable-win-x64.zip** со [страницы релиза](https://github.com/DmitryHorizon/Lethen/releases/tag/v0.19.2).
 2. Распакуйте архив в папку с правом записи.
 3. Запустите **Lethen.exe**.
 
@@ -115,7 +115,7 @@ Lethen — портативный менеджер буфера обмена д�
 
 | Файл | Назначение |
 | --- | --- |
-| [Lethen-0.19.2-portable-win-x64.zip](https://github.com/DmitryHorizon/Lethen/releases/download/v0.19.0/Lethen-0.19.0-portable-win-x64.zip) | Готовая программа |
+| [Lethen-0.19.2-portable-win-x64.zip](https://github.com/DmitryHorizon/Lethen/releases/download/v0.19.2/Lethen-0.19.2-portable-win-x64.zip) | Готовая программа |
 | [Lethen-0.19.2-source.zip](https://github.com/DmitryHorizon/Lethen/releases/download/v0.19.2/Lethen-0.19.2-source.zip) | Исходный код |
 | [Lethen-0.19.2-SHA256SUMS.txt](https://github.com/DmitryHorizon/Lethen/releases/download/v0.19.2/Lethen-0.19.2-SHA256SUMS.txt) | Контрольные суммы архивов |
 
