@@ -14,56 +14,31 @@
 
 Keep clipboard history, notes, and collections in one place. Filter text, links, images, and files, pin important items, and use drag and drop to organize them.
 
-<details>
-<summary>Watch the Library demo</summary>
-
 ![Library](docs/media/library.webp)
-
-</details>
 
 ### Quick View
 
 Press **Ctrl + Alt + V** to open history over your current app. Search for an item and press **Enter** to paste it. Emoji and special characters are available from the same window.
 
-<details>
-<summary>Watch the Quick View demo</summary>
-
 ![Quick View](docs/media/quick-view.webp)
-
-</details>
 
 ### Screenshot capture and editing
 
 Press **Ctrl + Alt + P**, then select part of the screen. Keep multiple captures open in tabs, add arrows, text, and numbered or lettered markers, and save the result as PNG. For sensitive areas, use an opaque fill.
 
-<details>
-<summary>Watch the screenshot editor demo</summary>
-
 ![Screenshot capture and editing](docs/media/screenshot-editor.webp)
-
-</details>
 
 ### Text extraction from images
 
 Press **Ctrl + Alt + T** and select text on screen, or select a region in the screenshot editor. The optional OCR module supports English and Russian. Edit the result and copy it or save it to history.
 
-<details>
-<summary>Watch the text extraction demo</summary>
-
 ![Text extraction from images](docs/media/text-extraction.webp)
-
-</details>
 
 ### Voice dictation
 
 Use **Ctrl + Alt + Space** to start and stop dictation. Choose GigaAM for Russian or Whisper for English and other supported languages. Review the transcript before pasting, copying, or saving it to history.
 
-<details>
-<summary>Watch the voice dictation demo</summary>
-
 ![Voice dictation](docs/media/voice-dictation.webp)
-
-</details>
 
 ### Privacy and local encryption
 
