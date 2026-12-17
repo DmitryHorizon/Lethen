@@ -6,7 +6,7 @@
 
 **Портативный менеджер буфера обмена для Windows 11 x64.** Сохраняйте скопированное, находите нужное в истории и вставляйте прямо в программу, где работаете.
 
-[**Скачать Lethen 1.0.0 для Windows**](https://github.com/DmitryHorizon/Lethen/releases/download/v1.0.0/Lethen-1.0.0-portable-win-x64.zip) · [Что нового](https://github.com/DmitryHorizon/Lethen/releases/tag/v1.0.0) · [Сообщить об ошибке](https://github.com/DmitryHorizon/Lethen/issues)
+[**Скачать Lethen 1.0.1 для Windows**](https://github.com/DmitryHorizon/Lethen/releases/download/v1.0.1/Lethen-1.0.1-portable-win-x64.zip) · [Что нового](https://github.com/DmitryHorizon/Lethen/releases/tag/v1.0.1) · [Сообщить об ошибке](https://github.com/DmitryHorizon/Lethen/issues)
 
 ## Возможности
 
@@ -48,12 +48,12 @@
 
 ## Как начать
 
-1. Скачайте [портативный ZIP](https://github.com/DmitryHorizon/Lethen/releases/download/v1.0.0/Lethen-1.0.0-portable-win-x64.zip) и распакуйте в папку с правом записи.
+1. Скачайте [портативный ZIP](https://github.com/DmitryHorizon/Lethen/releases/download/v1.0.1/Lethen-1.0.1-portable-win-x64.zip) и распакуйте в папку с правом записи.
 2. Запустите **Lethen.exe**. Среда .NET уже в комплекте.
 3. Нажмите **Ctrl + Alt + V**, чтобы открыть Quick View. Сочетания клавиш, акцентный цвет, светлая, тёмная и акриловые темы доступны в настройках.
 
 **Обновляете Lethen?** Выйдите через трей и сделайте резервную копию всей папки программы. Распакуйте новый архив с заменой файлов программы, сохранив `Data`, `Modules`, `Profiles` и `settings.json`. Для отката восстановите папку целиком из резервной копии.
 
-[Архив исходников](https://github.com/DmitryHorizon/Lethen/releases/download/v1.0.0/Lethen-1.0.0-source.zip) · [Контрольные суммы SHA-256](https://github.com/DmitryHorizon/Lethen/releases/download/v1.0.0/Lethen-1.0.0-SHA256SUMS.txt) · [Все выпуски](https://github.com/DmitryHorizon/Lethen/releases)
+[Архив исходников](https://github.com/DmitryHorizon/Lethen/releases/download/v1.0.1/Lethen-1.0.1-source.zip) · [Контрольные суммы SHA-256](https://github.com/DmitryHorizon/Lethen/releases/download/v1.0.1/Lethen-1.0.1-SHA256SUMS.txt) · [Все выпуски](https://github.com/DmitryHorizon/Lethen/releases)
 
 **MIT · Copyright (c) 2026 Dmitry Horizon.** Лицензии сторонних компонентов поставляются с программой и её модулями.
