@@ -1,0 +1,23 @@
+**/bin/
+**/obj/
+.vs/
+artifacts/
+**/settings.json
+**/settings.json.*
+**/data/
+**/*.db
+**/*.db-*
+**/*.user
+**/*.dmp
+**/secrets*
+
+
+# Local data, diagnostics, credentials and working journal
+**/Modules/
+**/*.log
+**/.env
+**/.env.*
+**/*.pfx
+**/*.p12
+**/*.pem
+SESSION.md

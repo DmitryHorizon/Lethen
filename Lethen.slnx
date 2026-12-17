@@ -1,0 +1,19 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Lethen.Core/Lethen.Core.csproj" />
+    <Project Path="src/Lethen.Windows/Lethen.Windows.csproj" />
+    <Project Path="src/Lethen.Storage/Lethen.Storage.csproj" />
+    <Project Path="src/Lethen.App/Lethen.App.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Lethen.Core.Tests/Lethen.Core.Tests.csproj" />
+    <Project Path="tests/Lethen.Windows.Tests/Lethen.Windows.Tests.csproj" />
+  </Folder>
+  <Project Path="tests/Lethen.App.Tests/Lethen.App.Tests.csproj" />
+  <Project Path="tests/Lethen.History.Tests/Lethen.History.Tests.csproj" />
+  <Project Path="tests/Lethen.Clipboard.Tests/Lethen.Clipboard.Tests.csproj" />
+  <Project Path="tests/Lethen.Drag.Tests/Lethen.Drag.Tests.csproj" />
+  <Project Path="tests/Lethen.Collections.Tests/Lethen.Collections.Tests.csproj" />
+  <Project Path="tests/Lethen.Library.Tests/Lethen.Library.Tests.csproj" />
+  <Project Path="tests/Lethen.Storage.Tests/Lethen.Storage.Tests.csproj" />
+</Solution>

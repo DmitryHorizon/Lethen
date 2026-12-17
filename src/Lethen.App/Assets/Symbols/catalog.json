@@ -1,0 +1,3432 @@
+[
+  {
+    "Id": "s01",
+    "Value": "—",
+    "Russian": "длинное тире",
+    "English": "em dash",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s02",
+    "Value": "–",
+    "Russian": "короткое тире",
+    "English": "en dash",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s03",
+    "Value": "…",
+    "Russian": "многоточие",
+    "English": "ellipsis",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s04",
+    "Value": "«",
+    "Russian": "левая кавычка",
+    "English": "left quote",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s05",
+    "Value": "»",
+    "Russian": "правая кавычка",
+    "English": "right quote",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s06",
+    "Value": "„",
+    "Russian": "нижняя кавычка",
+    "English": "low quote",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s07",
+    "Value": "“",
+    "Russian": "верхняя кавычка",
+    "English": "high quote",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s08",
+    "Value": "•",
+    "Russian": "маркер",
+    "English": "bullet",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s09",
+    "Value": "§",
+    "Russian": "параграф",
+    "English": "section",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s10",
+    "Value": "№",
+    "Russian": "номер",
+    "English": "number",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s11",
+    "Value": "©",
+    "Russian": "авторское право",
+    "English": "copyright",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s12",
+    "Value": "®",
+    "Russian": "товарный знак",
+    "English": "registered",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s13",
+    "Value": "™",
+    "Russian": "торговая марка",
+    "English": "trademark",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s14",
+    "Value": "°",
+    "Russian": "градус",
+    "English": "degree",
+    "Group": "math"
+  },
+  {
+    "Id": "s15",
+    "Value": "±",
+    "Russian": "плюс минус",
+    "English": "plus minus",
+    "Group": "math"
+  },
+  {
+    "Id": "s16",
+    "Value": "×",
+    "Russian": "умножить",
+    "English": "multiply",
+    "Group": "math"
+  },
+  {
+    "Id": "s17",
+    "Value": "÷",
+    "Russian": "разделить",
+    "English": "divide",
+    "Group": "math"
+  },
+  {
+    "Id": "s18",
+    "Value": "≠",
+    "Russian": "не равно",
+    "English": "not equal",
+    "Group": "math"
+  },
+  {
+    "Id": "s19",
+    "Value": "≈",
+    "Russian": "примерно равно",
+    "English": "approximately equal",
+    "Group": "math"
+  },
+  {
+    "Id": "s20",
+    "Value": "≤",
+    "Russian": "меньше равно",
+    "English": "less equal",
+    "Group": "math"
+  },
+  {
+    "Id": "s21",
+    "Value": "≥",
+    "Russian": "больше равно",
+    "English": "greater equal",
+    "Group": "math"
+  },
+  {
+    "Id": "s22",
+    "Value": "∞",
+    "Russian": "бесконечность",
+    "English": "infinity",
+    "Group": "math"
+  },
+  {
+    "Id": "s23",
+    "Value": "√",
+    "Russian": "корень",
+    "English": "square root",
+    "Group": "math"
+  },
+  {
+    "Id": "s24",
+    "Value": "π",
+    "Russian": "пи число",
+    "English": "pi",
+    "Group": "math"
+  },
+  {
+    "Id": "s25",
+    "Value": "←",
+    "Russian": "стрелка влево",
+    "English": "left arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s26",
+    "Value": "→",
+    "Russian": "стрелка вправо",
+    "English": "right arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s27",
+    "Value": "↑",
+    "Russian": "стрелка вверх",
+    "English": "up arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s28",
+    "Value": "↓",
+    "Russian": "стрелка вниз",
+    "English": "down arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s29",
+    "Value": "↔",
+    "Russian": "стрелка в обе стороны",
+    "English": "both directions arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s30",
+    "Value": "₽",
+    "Russian": "рубль",
+    "English": "ruble",
+    "Group": "currency"
+  },
+  {
+    "Id": "s31",
+    "Value": "€",
+    "Russian": "евро",
+    "English": "euro",
+    "Group": "currency"
+  },
+  {
+    "Id": "s32",
+    "Value": "£",
+    "Russian": "фунт",
+    "English": "pound",
+    "Group": "currency"
+  },
+  {
+    "Id": "s33",
+    "Value": "¥",
+    "Russian": "иена юань",
+    "English": "yen yuan",
+    "Group": "currency"
+  },
+  {
+    "Id": "s034",
+    "Value": "$",
+    "Russian": "доллар",
+    "English": "dollar",
+    "Group": "currency"
+  },
+  {
+    "Id": "s035",
+    "Value": "¢",
+    "Russian": "цент",
+    "English": "cent",
+    "Group": "currency"
+  },
+  {
+    "Id": "s036",
+    "Value": "¤",
+    "Russian": "знак валюты",
+    "English": "currency sign",
+    "Group": "currency"
+  },
+  {
+    "Id": "s037",
+    "Value": "₿",
+    "Russian": "биткоин",
+    "English": "bitcoin",
+    "Group": "currency"
+  },
+  {
+    "Id": "s038",
+    "Value": "₩",
+    "Russian": "южнокорейская вона",
+    "English": "Korean won",
+    "Group": "currency"
+  },
+  {
+    "Id": "s039",
+    "Value": "₹",
+    "Russian": "индийская рупия",
+    "English": "Indian rupee",
+    "Group": "currency"
+  },
+  {
+    "Id": "s040",
+    "Value": "₺",
+    "Russian": "турецкая лира",
+    "English": "Turkish lira",
+    "Group": "currency"
+  },
+  {
+    "Id": "s041",
+    "Value": "₴",
+    "Russian": "украинская гривна",
+    "English": "Ukrainian hryvnia",
+    "Group": "currency"
+  },
+  {
+    "Id": "s042",
+    "Value": "₫",
+    "Russian": "вьетнамский донг",
+    "English": "Vietnamese dong",
+    "Group": "currency"
+  },
+  {
+    "Id": "s043",
+    "Value": "₪",
+    "Russian": "израильский шекель",
+    "English": "Israeli shekel",
+    "Group": "currency"
+  },
+  {
+    "Id": "s044",
+    "Value": "₱",
+    "Russian": "филиппинское песо",
+    "English": "Philippine peso",
+    "Group": "currency"
+  },
+  {
+    "Id": "s045",
+    "Value": "฿",
+    "Russian": "таиландский бат",
+    "English": "Thai baht",
+    "Group": "currency"
+  },
+  {
+    "Id": "s046",
+    "Value": "₦",
+    "Russian": "нигерийская найра",
+    "English": "Nigerian naira",
+    "Group": "currency"
+  },
+  {
+    "Id": "s047",
+    "Value": "₡",
+    "Russian": "костариканский колон",
+    "English": "Costa Rican colon",
+    "Group": "currency"
+  },
+  {
+    "Id": "s048",
+    "Value": "₲",
+    "Russian": "парагвайский гуарани",
+    "English": "Paraguayan guarani",
+    "Group": "currency"
+  },
+  {
+    "Id": "s049",
+    "Value": "₵",
+    "Russian": "ганский седи",
+    "English": "Ghanaian cedi",
+    "Group": "currency"
+  },
+  {
+    "Id": "s050",
+    "Value": "₭",
+    "Russian": "лаосский кип",
+    "English": "Lao kip",
+    "Group": "currency"
+  },
+  {
+    "Id": "s051",
+    "Value": "₮",
+    "Russian": "монгольский тугрик",
+    "English": "Mongolian tugrik",
+    "Group": "currency"
+  },
+  {
+    "Id": "s052",
+    "Value": "₸",
+    "Russian": "казахстанский тенге",
+    "English": "Kazakh tenge",
+    "Group": "currency"
+  },
+  {
+    "Id": "s053",
+    "Value": "₾",
+    "Russian": "грузинский лари",
+    "English": "Georgian lari",
+    "Group": "currency"
+  },
+  {
+    "Id": "s054",
+    "Value": "₳",
+    "Russian": "аргентинский аустраль",
+    "English": "Argentine austral",
+    "Group": "currency"
+  },
+  {
+    "Id": "s055",
+    "Value": "₠",
+    "Russian": "европейская валютная единица экю",
+    "English": "European currency unit ecu",
+    "Group": "currency"
+  },
+  {
+    "Id": "s056",
+    "Value": "₢",
+    "Russian": "бразильский крузейро",
+    "English": "Brazilian cruzeiro",
+    "Group": "currency"
+  },
+  {
+    "Id": "s057",
+    "Value": "₣",
+    "Russian": "франк",
+    "English": "franc",
+    "Group": "currency"
+  },
+  {
+    "Id": "s058",
+    "Value": "₤",
+    "Russian": "лира",
+    "English": "lira",
+    "Group": "currency"
+  },
+  {
+    "Id": "s059",
+    "Value": "₥",
+    "Russian": "милль",
+    "English": "mill currency",
+    "Group": "currency"
+  },
+  {
+    "Id": "s060",
+    "Value": "₧",
+    "Russian": "испанская песета",
+    "English": "Spanish peseta",
+    "Group": "currency"
+  },
+  {
+    "Id": "s061",
+    "Value": "₨",
+    "Russian": "рупия",
+    "English": "rupee",
+    "Group": "currency"
+  },
+  {
+    "Id": "s062",
+    "Value": "+",
+    "Russian": "плюс сложение",
+    "English": "plus addition",
+    "Group": "math"
+  },
+  {
+    "Id": "s063",
+    "Value": "−",
+    "Russian": "минус вычитание",
+    "English": "minus subtraction",
+    "Group": "math"
+  },
+  {
+    "Id": "s064",
+    "Value": "=",
+    "Russian": "равно",
+    "English": "equals",
+    "Group": "math"
+  },
+  {
+    "Id": "s065",
+    "Value": "<",
+    "Russian": "меньше",
+    "English": "less than",
+    "Group": "math"
+  },
+  {
+    "Id": "s066",
+    "Value": ">",
+    "Russian": "больше",
+    "English": "greater than",
+    "Group": "math"
+  },
+  {
+    "Id": "s067",
+    "Value": "%",
+    "Russian": "процент",
+    "English": "percent",
+    "Group": "math"
+  },
+  {
+    "Id": "s068",
+    "Value": "‰",
+    "Russian": "промилле",
+    "English": "per mille",
+    "Group": "math"
+  },
+  {
+    "Id": "s069",
+    "Value": "‱",
+    "Russian": "десятитысячная доля",
+    "English": "per ten thousand",
+    "Group": "math"
+  },
+  {
+    "Id": "s070",
+    "Value": "∓",
+    "Russian": "минус плюс",
+    "English": "minus or plus",
+    "Group": "math"
+  },
+  {
+    "Id": "s071",
+    "Value": "≡",
+    "Russian": "тождественно равно",
+    "English": "identical equivalent",
+    "Group": "math"
+  },
+  {
+    "Id": "s072",
+    "Value": "≅",
+    "Russian": "приблизительно равно конгруэнтно",
+    "English": "approximately equal congruent",
+    "Group": "math"
+  },
+  {
+    "Id": "s073",
+    "Value": "≃",
+    "Russian": "асимптотически равно",
+    "English": "asymptotically equal",
+    "Group": "math"
+  },
+  {
+    "Id": "s074",
+    "Value": "≪",
+    "Russian": "много меньше",
+    "English": "much less",
+    "Group": "math"
+  },
+  {
+    "Id": "s075",
+    "Value": "≫",
+    "Russian": "много больше",
+    "English": "much greater",
+    "Group": "math"
+  },
+  {
+    "Id": "s076",
+    "Value": "∝",
+    "Russian": "пропорционально",
+    "English": "proportional",
+    "Group": "math"
+  },
+  {
+    "Id": "s077",
+    "Value": "∑",
+    "Russian": "сумма",
+    "English": "summation",
+    "Group": "math"
+  },
+  {
+    "Id": "s078",
+    "Value": "∏",
+    "Russian": "произведение",
+    "English": "product",
+    "Group": "math"
+  },
+  {
+    "Id": "s079",
+    "Value": "∫",
+    "Russian": "интеграл",
+    "English": "integral",
+    "Group": "math"
+  },
+  {
+    "Id": "s080",
+    "Value": "∬",
+    "Russian": "двойной интеграл",
+    "English": "double integral",
+    "Group": "math"
+  },
+  {
+    "Id": "s081",
+    "Value": "∭",
+    "Russian": "тройной интеграл",
+    "English": "triple integral",
+    "Group": "math"
+  },
+  {
+    "Id": "s082",
+    "Value": "∮",
+    "Russian": "контурный интеграл",
+    "English": "contour integral",
+    "Group": "math"
+  },
+  {
+    "Id": "s083",
+    "Value": "∂",
+    "Russian": "частная производная",
+    "English": "partial derivative",
+    "Group": "math"
+  },
+  {
+    "Id": "s084",
+    "Value": "∆",
+    "Russian": "приращение дельта",
+    "English": "increment delta",
+    "Group": "math"
+  },
+  {
+    "Id": "s085",
+    "Value": "∇",
+    "Russian": "набла градиент",
+    "English": "nabla gradient",
+    "Group": "math"
+  },
+  {
+    "Id": "s086",
+    "Value": "∈",
+    "Russian": "принадлежит множеству",
+    "English": "element of set",
+    "Group": "math"
+  },
+  {
+    "Id": "s087",
+    "Value": "∉",
+    "Russian": "не принадлежит множеству",
+    "English": "not element of set",
+    "Group": "math"
+  },
+  {
+    "Id": "s088",
+    "Value": "∋",
+    "Russian": "содержит элемент",
+    "English": "contains as member",
+    "Group": "math"
+  },
+  {
+    "Id": "s089",
+    "Value": "∅",
+    "Russian": "пустое множество",
+    "English": "empty set",
+    "Group": "math"
+  },
+  {
+    "Id": "s090",
+    "Value": "∩",
+    "Russian": "пересечение множеств",
+    "English": "set intersection",
+    "Group": "math"
+  },
+  {
+    "Id": "s091",
+    "Value": "∪",
+    "Russian": "объединение множеств",
+    "English": "set union",
+    "Group": "math"
+  },
+  {
+    "Id": "s092",
+    "Value": "⊂",
+    "Russian": "подмножество",
+    "English": "subset",
+    "Group": "math"
+  },
+  {
+    "Id": "s093",
+    "Value": "⊃",
+    "Russian": "надмножество",
+    "English": "superset",
+    "Group": "math"
+  },
+  {
+    "Id": "s094",
+    "Value": "⊆",
+    "Russian": "подмножество или равно",
+    "English": "subset or equal",
+    "Group": "math"
+  },
+  {
+    "Id": "s095",
+    "Value": "⊇",
+    "Russian": "надмножество или равно",
+    "English": "superset or equal",
+    "Group": "math"
+  },
+  {
+    "Id": "s096",
+    "Value": "∀",
+    "Russian": "для всех",
+    "English": "for all",
+    "Group": "math"
+  },
+  {
+    "Id": "s097",
+    "Value": "∃",
+    "Russian": "существует",
+    "English": "there exists",
+    "Group": "math"
+  },
+  {
+    "Id": "s098",
+    "Value": "∄",
+    "Russian": "не существует",
+    "English": "there does not exist",
+    "Group": "math"
+  },
+  {
+    "Id": "s099",
+    "Value": "∧",
+    "Russian": "логическое и",
+    "English": "logical and",
+    "Group": "math"
+  },
+  {
+    "Id": "s100",
+    "Value": "∨",
+    "Russian": "логическое или",
+    "English": "logical or",
+    "Group": "math"
+  },
+  {
+    "Id": "s101",
+    "Value": "¬",
+    "Russian": "логическое отрицание",
+    "English": "logical not",
+    "Group": "math"
+  },
+  {
+    "Id": "s102",
+    "Value": "⊕",
+    "Russian": "плюс в круге исключающее или",
+    "English": "circled plus exclusive or",
+    "Group": "math"
+  },
+  {
+    "Id": "s103",
+    "Value": "⊗",
+    "Russian": "умножение в круге",
+    "English": "circled multiplication",
+    "Group": "math"
+  },
+  {
+    "Id": "s104",
+    "Value": "⊥",
+    "Russian": "перпендикулярно",
+    "English": "perpendicular",
+    "Group": "math"
+  },
+  {
+    "Id": "s105",
+    "Value": "∥",
+    "Russian": "параллельно",
+    "English": "parallel",
+    "Group": "math"
+  },
+  {
+    "Id": "s106",
+    "Value": "∠",
+    "Russian": "угол",
+    "English": "angle",
+    "Group": "math"
+  },
+  {
+    "Id": "s107",
+    "Value": "∴",
+    "Russian": "следовательно",
+    "English": "therefore",
+    "Group": "math"
+  },
+  {
+    "Id": "s108",
+    "Value": "∵",
+    "Russian": "потому что",
+    "English": "because",
+    "Group": "math"
+  },
+  {
+    "Id": "s109",
+    "Value": "∛",
+    "Russian": "кубический корень",
+    "English": "cube root",
+    "Group": "math"
+  },
+  {
+    "Id": "s110",
+    "Value": "∜",
+    "Russian": "корень четвёртой степени",
+    "English": "fourth root",
+    "Group": "math"
+  },
+  {
+    "Id": "s111",
+    "Value": "¹",
+    "Russian": "единица верхний индекс",
+    "English": "superscript one",
+    "Group": "math"
+  },
+  {
+    "Id": "s112",
+    "Value": "²",
+    "Russian": "двойка квадрат верхний индекс",
+    "English": "superscript two squared",
+    "Group": "math"
+  },
+  {
+    "Id": "s113",
+    "Value": "³",
+    "Russian": "тройка куб верхний индекс",
+    "English": "superscript three cubed",
+    "Group": "math"
+  },
+  {
+    "Id": "s114",
+    "Value": "⁰",
+    "Russian": "ноль верхний индекс",
+    "English": "superscript zero",
+    "Group": "math"
+  },
+  {
+    "Id": "s115",
+    "Value": "⁴",
+    "Russian": "четвёрка верхний индекс",
+    "English": "superscript four",
+    "Group": "math"
+  },
+  {
+    "Id": "s116",
+    "Value": "⁵",
+    "Russian": "пятёрка верхний индекс",
+    "English": "superscript five",
+    "Group": "math"
+  },
+  {
+    "Id": "s117",
+    "Value": "⁶",
+    "Russian": "шестёрка верхний индекс",
+    "English": "superscript six",
+    "Group": "math"
+  },
+  {
+    "Id": "s118",
+    "Value": "⁷",
+    "Russian": "семёрка верхний индекс",
+    "English": "superscript seven",
+    "Group": "math"
+  },
+  {
+    "Id": "s119",
+    "Value": "⁸",
+    "Russian": "восьмёрка верхний индекс",
+    "English": "superscript eight",
+    "Group": "math"
+  },
+  {
+    "Id": "s120",
+    "Value": "⁹",
+    "Russian": "девятка верхний индекс",
+    "English": "superscript nine",
+    "Group": "math"
+  },
+  {
+    "Id": "s121",
+    "Value": "₀",
+    "Russian": "ноль нижний индекс",
+    "English": "subscript zero",
+    "Group": "math"
+  },
+  {
+    "Id": "s122",
+    "Value": "₁",
+    "Russian": "единица нижний индекс",
+    "English": "subscript one",
+    "Group": "math"
+  },
+  {
+    "Id": "s123",
+    "Value": "₂",
+    "Russian": "двойка нижний индекс",
+    "English": "subscript two",
+    "Group": "math"
+  },
+  {
+    "Id": "s124",
+    "Value": "₃",
+    "Russian": "тройка нижний индекс",
+    "English": "subscript three",
+    "Group": "math"
+  },
+  {
+    "Id": "s125",
+    "Value": "₄",
+    "Russian": "четвёрка нижний индекс",
+    "English": "subscript four",
+    "Group": "math"
+  },
+  {
+    "Id": "s126",
+    "Value": "₅",
+    "Russian": "пятёрка нижний индекс",
+    "English": "subscript five",
+    "Group": "math"
+  },
+  {
+    "Id": "s127",
+    "Value": "₆",
+    "Russian": "шестёрка нижний индекс",
+    "English": "subscript six",
+    "Group": "math"
+  },
+  {
+    "Id": "s128",
+    "Value": "₇",
+    "Russian": "семёрка нижний индекс",
+    "English": "subscript seven",
+    "Group": "math"
+  },
+  {
+    "Id": "s129",
+    "Value": "₈",
+    "Russian": "восьмёрка нижний индекс",
+    "English": "subscript eight",
+    "Group": "math"
+  },
+  {
+    "Id": "s130",
+    "Value": "₉",
+    "Russian": "девятка нижний индекс",
+    "English": "subscript nine",
+    "Group": "math"
+  },
+  {
+    "Id": "s131",
+    "Value": "¼",
+    "Russian": "одна четверть",
+    "English": "one quarter fraction",
+    "Group": "math"
+  },
+  {
+    "Id": "s132",
+    "Value": "½",
+    "Russian": "одна вторая половина",
+    "English": "one half fraction",
+    "Group": "math"
+  },
+  {
+    "Id": "s133",
+    "Value": "¾",
+    "Russian": "три четверти",
+    "English": "three quarters fraction",
+    "Group": "math"
+  },
+  {
+    "Id": "s134",
+    "Value": "⅓",
+    "Russian": "одна треть",
+    "English": "one third fraction",
+    "Group": "math"
+  },
+  {
+    "Id": "s135",
+    "Value": "⅔",
+    "Russian": "две трети",
+    "English": "two thirds fraction",
+    "Group": "math"
+  },
+  {
+    "Id": "s136",
+    "Value": "⅕",
+    "Russian": "одна пятая",
+    "English": "one fifth fraction",
+    "Group": "math"
+  },
+  {
+    "Id": "s137",
+    "Value": "⅖",
+    "Russian": "две пятых",
+    "English": "two fifths fraction",
+    "Group": "math"
+  },
+  {
+    "Id": "s138",
+    "Value": "⅗",
+    "Russian": "три пятых",
+    "English": "three fifths fraction",
+    "Group": "math"
+  },
+  {
+    "Id": "s139",
+    "Value": "⅘",
+    "Russian": "четыре пятых",
+    "English": "four fifths fraction",
+    "Group": "math"
+  },
+  {
+    "Id": "s140",
+    "Value": "⅙",
+    "Russian": "одна шестая",
+    "English": "one sixth fraction",
+    "Group": "math"
+  },
+  {
+    "Id": "s141",
+    "Value": "⅚",
+    "Russian": "пять шестых",
+    "English": "five sixths fraction",
+    "Group": "math"
+  },
+  {
+    "Id": "s142",
+    "Value": "⅛",
+    "Russian": "одна восьмая",
+    "English": "one eighth fraction",
+    "Group": "math"
+  },
+  {
+    "Id": "s143",
+    "Value": "⅜",
+    "Russian": "три восьмых",
+    "English": "three eighths fraction",
+    "Group": "math"
+  },
+  {
+    "Id": "s144",
+    "Value": "⅝",
+    "Russian": "пять восьмых",
+    "English": "five eighths fraction",
+    "Group": "math"
+  },
+  {
+    "Id": "s145",
+    "Value": "⅞",
+    "Russian": "семь восьмых",
+    "English": "seven eighths fraction",
+    "Group": "math"
+  },
+  {
+    "Id": "s146",
+    "Value": "ℕ",
+    "Russian": "натуральные числа",
+    "English": "natural numbers",
+    "Group": "math"
+  },
+  {
+    "Id": "s147",
+    "Value": "ℤ",
+    "Russian": "целые числа",
+    "English": "integers",
+    "Group": "math"
+  },
+  {
+    "Id": "s148",
+    "Value": "ℚ",
+    "Russian": "рациональные числа",
+    "English": "rational numbers",
+    "Group": "math"
+  },
+  {
+    "Id": "s149",
+    "Value": "ℝ",
+    "Russian": "действительные числа",
+    "English": "real numbers",
+    "Group": "math"
+  },
+  {
+    "Id": "s150",
+    "Value": "ℂ",
+    "Russian": "комплексные числа",
+    "English": "complex numbers",
+    "Group": "math"
+  },
+  {
+    "Id": "s151",
+    "Value": "↕",
+    "Russian": "стрелка вверх вниз",
+    "English": "up down arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s152",
+    "Value": "↖",
+    "Russian": "стрелка вверх влево",
+    "English": "north west arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s153",
+    "Value": "↗",
+    "Russian": "стрелка вверх вправо",
+    "English": "north east arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s154",
+    "Value": "↘",
+    "Russian": "стрелка вниз вправо",
+    "English": "south east arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s155",
+    "Value": "↙",
+    "Russian": "стрелка вниз влево",
+    "English": "south west arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s156",
+    "Value": "↩",
+    "Russian": "стрелка с поворотом влево",
+    "English": "left return arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s157",
+    "Value": "↪",
+    "Russian": "стрелка с поворотом вправо",
+    "English": "right return arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s158",
+    "Value": "↰",
+    "Russian": "стрелка вверх с поворотом влево",
+    "English": "up left turn arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s159",
+    "Value": "↱",
+    "Russian": "стрелка вверх с поворотом вправо",
+    "English": "up right turn arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s160",
+    "Value": "↲",
+    "Russian": "стрелка вниз с поворотом влево",
+    "English": "down left turn arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s161",
+    "Value": "↳",
+    "Russian": "стрелка вниз с поворотом вправо",
+    "English": "down right turn arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s162",
+    "Value": "↶",
+    "Russian": "дуга против часовой стрелки",
+    "English": "anticlockwise top arc arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s163",
+    "Value": "↷",
+    "Russian": "дуга по часовой стрелке",
+    "English": "clockwise top arc arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s164",
+    "Value": "↺",
+    "Russian": "против часовой стрелки",
+    "English": "anticlockwise arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s165",
+    "Value": "↻",
+    "Russian": "по часовой стрелке",
+    "English": "clockwise arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s166",
+    "Value": "⇐",
+    "Russian": "двойная стрелка влево",
+    "English": "double left arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s167",
+    "Value": "⇒",
+    "Russian": "двойная стрелка вправо",
+    "English": "double right arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s168",
+    "Value": "⇑",
+    "Russian": "двойная стрелка вверх",
+    "English": "double up arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s169",
+    "Value": "⇓",
+    "Russian": "двойная стрелка вниз",
+    "English": "double down arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s170",
+    "Value": "⇔",
+    "Russian": "двойная стрелка в обе стороны",
+    "English": "double left right arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s171",
+    "Value": "⇕",
+    "Russian": "двойная стрелка вверх вниз",
+    "English": "double up down arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s172",
+    "Value": "⇄",
+    "Russian": "встречные стрелки вправо влево",
+    "English": "opposing right left arrows",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s173",
+    "Value": "⇆",
+    "Russian": "встречные стрелки влево вправо",
+    "English": "opposing left right arrows",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s174",
+    "Value": "⇅",
+    "Russian": "встречные стрелки вверх вниз",
+    "English": "opposing up down arrows",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s175",
+    "Value": "⇵",
+    "Russian": "встречные стрелки вниз вверх",
+    "English": "opposing down up arrows",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s176",
+    "Value": "⇇",
+    "Russian": "две стрелки влево",
+    "English": "paired left arrows",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s177",
+    "Value": "⇉",
+    "Russian": "две стрелки вправо",
+    "English": "paired right arrows",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s178",
+    "Value": "⇈",
+    "Russian": "две стрелки вверх",
+    "English": "paired up arrows",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s179",
+    "Value": "⇊",
+    "Russian": "две стрелки вниз",
+    "English": "paired down arrows",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s180",
+    "Value": "↦",
+    "Russian": "отображение вправо",
+    "English": "right maps to arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s181",
+    "Value": "↤",
+    "Russian": "отображение влево",
+    "English": "left maps from arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s182",
+    "Value": "↠",
+    "Russian": "стрелка с двойным наконечником вправо",
+    "English": "right two headed arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s183",
+    "Value": "↞",
+    "Russian": "стрелка с двойным наконечником влево",
+    "English": "left two headed arrow",
+    "Group": "arrows"
+  },
+  {
+    "Id": "s184",
+    "Value": "!",
+    "Russian": "восклицательный знак",
+    "English": "exclamation mark",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s185",
+    "Value": "?",
+    "Russian": "вопросительный знак",
+    "English": "question mark",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s186",
+    "Value": "¡",
+    "Russian": "перевёрнутый восклицательный знак",
+    "English": "inverted exclamation mark",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s187",
+    "Value": "¿",
+    "Russian": "перевёрнутый вопросительный знак",
+    "English": "inverted question mark",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s188",
+    "Value": "‽",
+    "Russian": "вопросительно восклицательный знак",
+    "English": "interrobang",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s189",
+    "Value": "‼",
+    "Russian": "двойной восклицательный знак",
+    "English": "double exclamation mark",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s190",
+    "Value": "⁇",
+    "Russian": "двойной вопросительный знак",
+    "English": "double question mark",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s191",
+    "Value": "⁈",
+    "Russian": "вопросительный и восклицательный знаки",
+    "English": "question exclamation mark",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s192",
+    "Value": "⁉",
+    "Russian": "восклицательный и вопросительный знаки",
+    "English": "exclamation question mark",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s193",
+    "Value": "‘",
+    "Russian": "левая одинарная кавычка",
+    "English": "left single quotation mark",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s194",
+    "Value": "’",
+    "Russian": "правая одинарная кавычка апостроф",
+    "English": "right single quotation mark apostrophe",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s195",
+    "Value": "‚",
+    "Russian": "нижняя одинарная кавычка",
+    "English": "low single quotation mark",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s196",
+    "Value": "”",
+    "Russian": "правая двойная кавычка",
+    "English": "right double quotation mark",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s197",
+    "Value": "‹",
+    "Russian": "левая одинарная угловая кавычка",
+    "English": "left single angle quotation mark",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s198",
+    "Value": "›",
+    "Russian": "правая одинарная угловая кавычка",
+    "English": "right single angle quotation mark",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s199",
+    "Value": "†",
+    "Russian": "типографский крестик",
+    "English": "dagger",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s200",
+    "Value": "‡",
+    "Russian": "двойной типографский крестик",
+    "English": "double dagger",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s201",
+    "Value": "¶",
+    "Russian": "абзац пилкроу",
+    "English": "pilcrow paragraph mark",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s202",
+    "Value": "·",
+    "Russian": "средняя точка",
+    "English": "middle dot",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s203",
+    "Value": "‣",
+    "Russian": "треугольный маркер",
+    "English": "triangular bullet",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s204",
+    "Value": "‧",
+    "Russian": "точка переноса",
+    "English": "hyphenation point",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s205",
+    "Value": "※",
+    "Russian": "знак примечания",
+    "English": "reference mark",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s206",
+    "Value": "‖",
+    "Russian": "двойная вертикальная черта",
+    "English": "double vertical line",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s207",
+    "Value": "¦",
+    "Russian": "разорванная вертикальная черта",
+    "English": "broken vertical bar",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s208",
+    "Value": "⁂",
+    "Russian": "астеризм три звёздочки",
+    "English": "asterism",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s209",
+    "Value": "⁎",
+    "Russian": "нижняя звёздочка",
+    "English": "low asterisk",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s210",
+    "Value": "‾",
+    "Russian": "надчёркивание",
+    "English": "overline",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s211",
+    "Value": "_",
+    "Russian": "подчёркивание",
+    "English": "underscore",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s212",
+    "Value": "#",
+    "Russian": "решётка",
+    "English": "number sign hash",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s213",
+    "Value": "&",
+    "Russian": "амперсанд и",
+    "English": "ampersand",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s214",
+    "Value": "@",
+    "Russian": "собака электронная почта",
+    "English": "at sign email",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s215",
+    "Value": "*",
+    "Russian": "звёздочка астериск",
+    "English": "asterisk",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s216",
+    "Value": "~",
+    "Russian": "тильда",
+    "English": "tilde",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s217",
+    "Value": "^",
+    "Russian": "циркумфлекс знак степени",
+    "English": "caret circumflex",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s218",
+    "Value": "`",
+    "Russian": "обратная кавычка",
+    "English": "backtick grave accent",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s219",
+    "Value": "′",
+    "Russian": "штрих минуты футы",
+    "English": "prime minutes feet",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s220",
+    "Value": "″",
+    "Russian": "двойной штрих секунды дюймы",
+    "English": "double prime seconds inches",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s221",
+    "Value": "‴",
+    "Russian": "тройной штрих",
+    "English": "triple prime",
+    "Group": "punctuation"
+  },
+  {
+    "Id": "s222",
+    "Value": "À",
+    "Russian": "латиница а с грависом прописная",
+    "English": "Latin A grave uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s223",
+    "Value": "à",
+    "Russian": "латиница а с грависом строчная",
+    "English": "Latin A grave lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s224",
+    "Value": "Á",
+    "Russian": "латиница а с акутом прописная",
+    "English": "Latin A acute uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s225",
+    "Value": "á",
+    "Russian": "латиница а с акутом строчная",
+    "English": "Latin A acute lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s226",
+    "Value": "Â",
+    "Russian": "латиница а с циркумфлексом прописная",
+    "English": "Latin A circumflex uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s227",
+    "Value": "â",
+    "Russian": "латиница а с циркумфлексом строчная",
+    "English": "Latin A circumflex lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s228",
+    "Value": "Ã",
+    "Russian": "латиница а с тильдой прописная",
+    "English": "Latin A tilde uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s229",
+    "Value": "ã",
+    "Russian": "латиница а с тильдой строчная",
+    "English": "Latin A tilde lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s230",
+    "Value": "Ä",
+    "Russian": "латиница а с умлаутом прописная",
+    "English": "Latin A diaeresis umlaut uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s231",
+    "Value": "ä",
+    "Russian": "латиница а с умлаутом строчная",
+    "English": "Latin A diaeresis umlaut lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s232",
+    "Value": "Å",
+    "Russian": "латиница а с кружком прописная",
+    "English": "Latin A ring uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s233",
+    "Value": "å",
+    "Russian": "латиница а с кружком строчная",
+    "English": "Latin A ring lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s234",
+    "Value": "Ā",
+    "Russian": "латиница а с макроном прописная",
+    "English": "Latin A macron uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s235",
+    "Value": "ā",
+    "Russian": "латиница а с макроном строчная",
+    "English": "Latin A macron lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s236",
+    "Value": "Ă",
+    "Russian": "латиница а с краткой прописная",
+    "English": "Latin A breve uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s237",
+    "Value": "ă",
+    "Russian": "латиница а с краткой строчная",
+    "English": "Latin A breve lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s238",
+    "Value": "Ą",
+    "Russian": "латиница а с огонэком прописная",
+    "English": "Latin A ogonek uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s239",
+    "Value": "ą",
+    "Russian": "латиница а с огонэком строчная",
+    "English": "Latin A ogonek lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s240",
+    "Value": "Æ",
+    "Russian": "латиница лигатура ае прописная",
+    "English": "Latin AE ligature uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s241",
+    "Value": "æ",
+    "Russian": "латиница лигатура ае строчная",
+    "English": "Latin AE ligature lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s242",
+    "Value": "Ç",
+    "Russian": "латиница це с седилью прописная",
+    "English": "Latin C cedilla uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s243",
+    "Value": "ç",
+    "Russian": "латиница це с седилью строчная",
+    "English": "Latin C cedilla lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s244",
+    "Value": "Ć",
+    "Russian": "латиница це с акутом прописная",
+    "English": "Latin C acute uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s245",
+    "Value": "ć",
+    "Russian": "латиница це с акутом строчная",
+    "English": "Latin C acute lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s246",
+    "Value": "Č",
+    "Russian": "латиница це с гачеком прописная",
+    "English": "Latin C caron uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s247",
+    "Value": "č",
+    "Russian": "латиница це с гачеком строчная",
+    "English": "Latin C caron lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s248",
+    "Value": "Ð",
+    "Russian": "латиница эт исландская прописная",
+    "English": "Latin Icelandic eth uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s249",
+    "Value": "ð",
+    "Russian": "латиница эт исландская строчная",
+    "English": "Latin Icelandic eth lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s250",
+    "Value": "Ď",
+    "Russian": "латиница дэ с гачеком прописная",
+    "English": "Latin D caron uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s251",
+    "Value": "ď",
+    "Russian": "латиница дэ с гачеком строчная",
+    "English": "Latin D caron lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s252",
+    "Value": "Đ",
+    "Russian": "латиница дэ с перечёркиванием прописная",
+    "English": "Latin D stroke uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s253",
+    "Value": "đ",
+    "Russian": "латиница дэ с перечёркиванием строчная",
+    "English": "Latin D stroke lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s254",
+    "Value": "È",
+    "Russian": "латиница е с грависом прописная",
+    "English": "Latin E grave uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s255",
+    "Value": "è",
+    "Russian": "латиница е с грависом строчная",
+    "English": "Latin E grave lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s256",
+    "Value": "É",
+    "Russian": "латиница е с акутом прописная",
+    "English": "Latin E acute uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s257",
+    "Value": "é",
+    "Russian": "латиница е с акутом строчная",
+    "English": "Latin E acute lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s258",
+    "Value": "Ê",
+    "Russian": "латиница е с циркумфлексом прописная",
+    "English": "Latin E circumflex uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s259",
+    "Value": "ê",
+    "Russian": "латиница е с циркумфлексом строчная",
+    "English": "Latin E circumflex lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s260",
+    "Value": "Ë",
+    "Russian": "латиница е с умлаутом прописная",
+    "English": "Latin E diaeresis uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s261",
+    "Value": "ë",
+    "Russian": "латиница е с умлаутом строчная",
+    "English": "Latin E diaeresis lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s262",
+    "Value": "Ē",
+    "Russian": "латиница е с макроном прописная",
+    "English": "Latin E macron uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s263",
+    "Value": "ē",
+    "Russian": "латиница е с макроном строчная",
+    "English": "Latin E macron lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s264",
+    "Value": "Ė",
+    "Russian": "латиница е с точкой прописная",
+    "English": "Latin E dot above uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s265",
+    "Value": "ė",
+    "Russian": "латиница е с точкой строчная",
+    "English": "Latin E dot above lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s266",
+    "Value": "Ę",
+    "Russian": "латиница е с огонэком прописная",
+    "English": "Latin E ogonek uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s267",
+    "Value": "ę",
+    "Russian": "латиница е с огонэком строчная",
+    "English": "Latin E ogonek lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s268",
+    "Value": "Ě",
+    "Russian": "латиница е с гачеком прописная",
+    "English": "Latin E caron uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s269",
+    "Value": "ě",
+    "Russian": "латиница е с гачеком строчная",
+    "English": "Latin E caron lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s270",
+    "Value": "Ğ",
+    "Russian": "латиница гэ с краткой прописная",
+    "English": "Latin G breve uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s271",
+    "Value": "ğ",
+    "Russian": "латиница гэ с краткой строчная",
+    "English": "Latin G breve lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s272",
+    "Value": "Ì",
+    "Russian": "латиница и с грависом прописная",
+    "English": "Latin I grave uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s273",
+    "Value": "ì",
+    "Russian": "латиница и с грависом строчная",
+    "English": "Latin I grave lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s274",
+    "Value": "Í",
+    "Russian": "латиница и с акутом прописная",
+    "English": "Latin I acute uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s275",
+    "Value": "í",
+    "Russian": "латиница и с акутом строчная",
+    "English": "Latin I acute lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s276",
+    "Value": "Î",
+    "Russian": "латиница и с циркумфлексом прописная",
+    "English": "Latin I circumflex uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s277",
+    "Value": "î",
+    "Russian": "латиница и с циркумфлексом строчная",
+    "English": "Latin I circumflex lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s278",
+    "Value": "Ï",
+    "Russian": "латиница и с умлаутом прописная",
+    "English": "Latin I diaeresis uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s279",
+    "Value": "ï",
+    "Russian": "латиница и с умлаутом строчная",
+    "English": "Latin I diaeresis lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s280",
+    "Value": "Ī",
+    "Russian": "латиница и с макроном прописная",
+    "English": "Latin I macron uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s281",
+    "Value": "ī",
+    "Russian": "латиница и с макроном строчная",
+    "English": "Latin I macron lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s282",
+    "Value": "İ",
+    "Russian": "латиница турецкая и прописная",
+    "English": "Latin Turkish I uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s283",
+    "Value": "ı",
+    "Russian": "латиница турецкая и строчная",
+    "English": "Latin Turkish I lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s284",
+    "Value": "Ł",
+    "Russian": "латиница эл с перечёркиванием прописная",
+    "English": "Latin L stroke uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s285",
+    "Value": "ł",
+    "Russian": "латиница эл с перечёркиванием строчная",
+    "English": "Latin L stroke lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s286",
+    "Value": "Ñ",
+    "Russian": "латиница эн с тильдой прописная",
+    "English": "Latin N tilde uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s287",
+    "Value": "ñ",
+    "Russian": "латиница эн с тильдой строчная",
+    "English": "Latin N tilde lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s288",
+    "Value": "Ń",
+    "Russian": "латиница эн с акутом прописная",
+    "English": "Latin N acute uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s289",
+    "Value": "ń",
+    "Russian": "латиница эн с акутом строчная",
+    "English": "Latin N acute lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s290",
+    "Value": "Ň",
+    "Russian": "латиница эн с гачеком прописная",
+    "English": "Latin N caron uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s291",
+    "Value": "ň",
+    "Russian": "латиница эн с гачеком строчная",
+    "English": "Latin N caron lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s292",
+    "Value": "Ò",
+    "Russian": "латиница о с грависом прописная",
+    "English": "Latin O grave uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s293",
+    "Value": "ò",
+    "Russian": "латиница о с грависом строчная",
+    "English": "Latin O grave lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s294",
+    "Value": "Ó",
+    "Russian": "латиница о с акутом прописная",
+    "English": "Latin O acute uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s295",
+    "Value": "ó",
+    "Russian": "латиница о с акутом строчная",
+    "English": "Latin O acute lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s296",
+    "Value": "Ô",
+    "Russian": "латиница о с циркумфлексом прописная",
+    "English": "Latin O circumflex uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s297",
+    "Value": "ô",
+    "Russian": "латиница о с циркумфлексом строчная",
+    "English": "Latin O circumflex lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s298",
+    "Value": "Õ",
+    "Russian": "латиница о с тильдой прописная",
+    "English": "Latin O tilde uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s299",
+    "Value": "õ",
+    "Russian": "латиница о с тильдой строчная",
+    "English": "Latin O tilde lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s300",
+    "Value": "Ö",
+    "Russian": "латиница о с умлаутом прописная",
+    "English": "Latin O diaeresis umlaut uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s301",
+    "Value": "ö",
+    "Russian": "латиница о с умлаутом строчная",
+    "English": "Latin O diaeresis umlaut lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s302",
+    "Value": "Ø",
+    "Russian": "латиница о с перечёркиванием прописная",
+    "English": "Latin O slash uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s303",
+    "Value": "ø",
+    "Russian": "латиница о с перечёркиванием строчная",
+    "English": "Latin O slash lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s304",
+    "Value": "Ō",
+    "Russian": "латиница о с макроном прописная",
+    "English": "Latin O macron uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s305",
+    "Value": "ō",
+    "Russian": "латиница о с макроном строчная",
+    "English": "Latin O macron lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s306",
+    "Value": "Ő",
+    "Russian": "латиница о с двойным акутом прописная",
+    "English": "Latin O double acute uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s307",
+    "Value": "ő",
+    "Russian": "латиница о с двойным акутом строчная",
+    "English": "Latin O double acute lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s308",
+    "Value": "Œ",
+    "Russian": "латиница лигатура ое прописная",
+    "English": "Latin OE ligature uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s309",
+    "Value": "œ",
+    "Russian": "латиница лигатура ое строчная",
+    "English": "Latin OE ligature lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s310",
+    "Value": "Ř",
+    "Russian": "латиница эр с гачеком прописная",
+    "English": "Latin R caron uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s311",
+    "Value": "ř",
+    "Russian": "латиница эр с гачеком строчная",
+    "English": "Latin R caron lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s312",
+    "Value": "Ś",
+    "Russian": "латиница эс с акутом прописная",
+    "English": "Latin S acute uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s313",
+    "Value": "ś",
+    "Russian": "латиница эс с акутом строчная",
+    "English": "Latin S acute lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s314",
+    "Value": "Š",
+    "Russian": "латиница эс с гачеком прописная",
+    "English": "Latin S caron uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s315",
+    "Value": "š",
+    "Russian": "латиница эс с гачеком строчная",
+    "English": "Latin S caron lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s316",
+    "Value": "Ş",
+    "Russian": "латиница эс с седилью прописная",
+    "English": "Latin S cedilla uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s317",
+    "Value": "ş",
+    "Russian": "латиница эс с седилью строчная",
+    "English": "Latin S cedilla lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s318",
+    "Value": "Þ",
+    "Russian": "латиница торн исландская прописная",
+    "English": "Latin Icelandic thorn uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s319",
+    "Value": "þ",
+    "Russian": "латиница торн исландская строчная",
+    "English": "Latin Icelandic thorn lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s320",
+    "Value": "Ť",
+    "Russian": "латиница тэ с гачеком прописная",
+    "English": "Latin T caron uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s321",
+    "Value": "ť",
+    "Russian": "латиница тэ с гачеком строчная",
+    "English": "Latin T caron lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s322",
+    "Value": "Ù",
+    "Russian": "латиница у с грависом прописная",
+    "English": "Latin U grave uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s323",
+    "Value": "ù",
+    "Russian": "латиница у с грависом строчная",
+    "English": "Latin U grave lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s324",
+    "Value": "Ú",
+    "Russian": "латиница у с акутом прописная",
+    "English": "Latin U acute uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s325",
+    "Value": "ú",
+    "Russian": "латиница у с акутом строчная",
+    "English": "Latin U acute lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s326",
+    "Value": "Û",
+    "Russian": "латиница у с циркумфлексом прописная",
+    "English": "Latin U circumflex uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s327",
+    "Value": "û",
+    "Russian": "латиница у с циркумфлексом строчная",
+    "English": "Latin U circumflex lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s328",
+    "Value": "Ü",
+    "Russian": "латиница у с умлаутом прописная",
+    "English": "Latin U diaeresis umlaut uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s329",
+    "Value": "ü",
+    "Russian": "латиница у с умлаутом строчная",
+    "English": "Latin U diaeresis umlaut lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s330",
+    "Value": "Ū",
+    "Russian": "латиница у с макроном прописная",
+    "English": "Latin U macron uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s331",
+    "Value": "ū",
+    "Russian": "латиница у с макроном строчная",
+    "English": "Latin U macron lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s332",
+    "Value": "Ů",
+    "Russian": "латиница у с кружком прописная",
+    "English": "Latin U ring uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s333",
+    "Value": "ů",
+    "Russian": "латиница у с кружком строчная",
+    "English": "Latin U ring lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s334",
+    "Value": "Ű",
+    "Russian": "латиница у с двойным акутом прописная",
+    "English": "Latin U double acute uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s335",
+    "Value": "ű",
+    "Russian": "латиница у с двойным акутом строчная",
+    "English": "Latin U double acute lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s336",
+    "Value": "Ý",
+    "Russian": "латиница игрек с акутом прописная",
+    "English": "Latin Y acute uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s337",
+    "Value": "ý",
+    "Russian": "латиница игрек с акутом строчная",
+    "English": "Latin Y acute lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s338",
+    "Value": "Ÿ",
+    "Russian": "латиница игрек с умлаутом прописная",
+    "English": "Latin Y diaeresis uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s339",
+    "Value": "ÿ",
+    "Russian": "латиница игрек с умлаутом строчная",
+    "English": "Latin Y diaeresis lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s340",
+    "Value": "Ź",
+    "Russian": "латиница зет с акутом прописная",
+    "English": "Latin Z acute uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s341",
+    "Value": "ź",
+    "Russian": "латиница зет с акутом строчная",
+    "English": "Latin Z acute lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s342",
+    "Value": "Ż",
+    "Russian": "латиница зет с точкой прописная",
+    "English": "Latin Z dot above uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s343",
+    "Value": "ż",
+    "Russian": "латиница зет с точкой строчная",
+    "English": "Latin Z dot above lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s344",
+    "Value": "Ž",
+    "Russian": "латиница зет с гачеком прописная",
+    "English": "Latin Z caron uppercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s345",
+    "Value": "ž",
+    "Russian": "латиница зет с гачеком строчная",
+    "English": "Latin Z caron lowercase",
+    "Group": "latin"
+  },
+  {
+    "Id": "s346",
+    "Value": "ß",
+    "Russian": "латинская эсцет",
+    "English": "Latin sharp s eszett",
+    "Group": "latin"
+  },
+  {
+    "Id": "s347",
+    "Value": "Α",
+    "Russian": "греческая альфа прописная",
+    "English": "Greek alpha uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s348",
+    "Value": "α",
+    "Russian": "греческая альфа строчная",
+    "English": "Greek alpha lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s349",
+    "Value": "Β",
+    "Russian": "греческая бета прописная",
+    "English": "Greek beta uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s350",
+    "Value": "β",
+    "Russian": "греческая бета строчная",
+    "English": "Greek beta lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s351",
+    "Value": "Γ",
+    "Russian": "греческая гамма прописная",
+    "English": "Greek gamma uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s352",
+    "Value": "γ",
+    "Russian": "греческая гамма строчная",
+    "English": "Greek gamma lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s353",
+    "Value": "Δ",
+    "Russian": "греческая дельта прописная",
+    "English": "Greek delta uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s354",
+    "Value": "δ",
+    "Russian": "греческая дельта строчная",
+    "English": "Greek delta lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s355",
+    "Value": "Ε",
+    "Russian": "греческая эпсилон прописная",
+    "English": "Greek epsilon uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s356",
+    "Value": "ε",
+    "Russian": "греческая эпсилон строчная",
+    "English": "Greek epsilon lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s357",
+    "Value": "Ζ",
+    "Russian": "греческая дзета прописная",
+    "English": "Greek zeta uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s358",
+    "Value": "ζ",
+    "Russian": "греческая дзета строчная",
+    "English": "Greek zeta lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s359",
+    "Value": "Η",
+    "Russian": "греческая эта прописная",
+    "English": "Greek eta uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s360",
+    "Value": "η",
+    "Russian": "греческая эта строчная",
+    "English": "Greek eta lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s361",
+    "Value": "Θ",
+    "Russian": "греческая тета прописная",
+    "English": "Greek theta uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s362",
+    "Value": "θ",
+    "Russian": "греческая тета строчная",
+    "English": "Greek theta lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s363",
+    "Value": "Ι",
+    "Russian": "греческая йота прописная",
+    "English": "Greek iota uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s364",
+    "Value": "ι",
+    "Russian": "греческая йота строчная",
+    "English": "Greek iota lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s365",
+    "Value": "Κ",
+    "Russian": "греческая каппа прописная",
+    "English": "Greek kappa uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s366",
+    "Value": "κ",
+    "Russian": "греческая каппа строчная",
+    "English": "Greek kappa lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s367",
+    "Value": "Λ",
+    "Russian": "греческая лямбда прописная",
+    "English": "Greek lambda uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s368",
+    "Value": "λ",
+    "Russian": "греческая лямбда строчная",
+    "English": "Greek lambda lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s369",
+    "Value": "Μ",
+    "Russian": "греческая мю прописная",
+    "English": "Greek mu uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s370",
+    "Value": "μ",
+    "Russian": "греческая мю строчная",
+    "English": "Greek mu lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s371",
+    "Value": "Ν",
+    "Russian": "греческая ню прописная",
+    "English": "Greek nu uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s372",
+    "Value": "ν",
+    "Russian": "греческая ню строчная",
+    "English": "Greek nu lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s373",
+    "Value": "Ξ",
+    "Russian": "греческая кси прописная",
+    "English": "Greek xi uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s374",
+    "Value": "ξ",
+    "Russian": "греческая кси строчная",
+    "English": "Greek xi lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s375",
+    "Value": "Ο",
+    "Russian": "греческая омикрон прописная",
+    "English": "Greek omicron uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s376",
+    "Value": "ο",
+    "Russian": "греческая омикрон строчная",
+    "English": "Greek omicron lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s377",
+    "Value": "Π",
+    "Russian": "греческая пи прописная",
+    "English": "Greek pi uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s378",
+    "Value": "Ρ",
+    "Russian": "греческая ро прописная",
+    "English": "Greek rho uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s379",
+    "Value": "ρ",
+    "Russian": "греческая ро строчная",
+    "English": "Greek rho lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s380",
+    "Value": "Σ",
+    "Russian": "греческая сигма прописная",
+    "English": "Greek sigma uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s381",
+    "Value": "σ",
+    "Russian": "греческая сигма строчная",
+    "English": "Greek sigma lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s382",
+    "Value": "Τ",
+    "Russian": "греческая тау прописная",
+    "English": "Greek tau uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s383",
+    "Value": "τ",
+    "Russian": "греческая тау строчная",
+    "English": "Greek tau lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s384",
+    "Value": "Υ",
+    "Russian": "греческая ипсилон прописная",
+    "English": "Greek upsilon uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s385",
+    "Value": "υ",
+    "Russian": "греческая ипсилон строчная",
+    "English": "Greek upsilon lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s386",
+    "Value": "Φ",
+    "Russian": "греческая фи прописная",
+    "English": "Greek phi uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s387",
+    "Value": "φ",
+    "Russian": "греческая фи строчная",
+    "English": "Greek phi lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s388",
+    "Value": "Χ",
+    "Russian": "греческая хи прописная",
+    "English": "Greek chi uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s389",
+    "Value": "χ",
+    "Russian": "греческая хи строчная",
+    "English": "Greek chi lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s390",
+    "Value": "Ψ",
+    "Russian": "греческая пси прописная",
+    "English": "Greek psi uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s391",
+    "Value": "ψ",
+    "Russian": "греческая пси строчная",
+    "English": "Greek psi lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s392",
+    "Value": "Ω",
+    "Russian": "греческая омега прописная",
+    "English": "Greek omega uppercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s393",
+    "Value": "ω",
+    "Russian": "греческая омега строчная",
+    "English": "Greek omega lowercase",
+    "Group": "greek"
+  },
+  {
+    "Id": "s394",
+    "Value": "ς",
+    "Russian": "греческая конечная сигма",
+    "English": "Greek final sigma",
+    "Group": "greek"
+  },
+  {
+    "Id": "s395",
+    "Value": "■",
+    "Russian": "закрашенный квадрат",
+    "English": "filled square",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s396",
+    "Value": "□",
+    "Russian": "пустой квадрат",
+    "English": "outline square",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s397",
+    "Value": "▪",
+    "Russian": "маленький закрашенный квадрат",
+    "English": "small filled square",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s398",
+    "Value": "▫",
+    "Russian": "маленький пустой квадрат",
+    "English": "small outline square",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s399",
+    "Value": "▣",
+    "Russian": "квадрат с точкой",
+    "English": "square with inner square",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s400",
+    "Value": "▤",
+    "Russian": "квадрат с горизонтальной штриховкой",
+    "English": "square horizontal fill",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s401",
+    "Value": "▥",
+    "Russian": "квадрат с вертикальной штриховкой",
+    "English": "square vertical fill",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s402",
+    "Value": "▦",
+    "Russian": "квадрат с сеткой",
+    "English": "square grid fill",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s403",
+    "Value": "▧",
+    "Russian": "квадрат с диагональной штриховкой",
+    "English": "square diagonal fill",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s404",
+    "Value": "▨",
+    "Russian": "квадрат с обратной штриховкой",
+    "English": "square reverse diagonal fill",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s405",
+    "Value": "▩",
+    "Russian": "квадрат с перекрёстной штриховкой",
+    "English": "square crosshatch fill",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s406",
+    "Value": "●",
+    "Russian": "закрашенный круг",
+    "English": "filled circle",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s407",
+    "Value": "○",
+    "Russian": "пустой круг",
+    "English": "outline circle",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s408",
+    "Value": "◉",
+    "Russian": "круг с точкой",
+    "English": "circle with dot",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s409",
+    "Value": "◎",
+    "Russian": "двойной круг",
+    "English": "double circle",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s410",
+    "Value": "◌",
+    "Russian": "пунктирный круг",
+    "English": "dotted circle",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s411",
+    "Value": "◍",
+    "Russian": "круг с вертикальной штриховкой",
+    "English": "circle vertical fill",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s412",
+    "Value": "◐",
+    "Russian": "круг закрашен слева",
+    "English": "circle left half filled",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s413",
+    "Value": "◑",
+    "Russian": "круг закрашен справа",
+    "English": "circle right half filled",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s414",
+    "Value": "◒",
+    "Russian": "круг закрашен снизу",
+    "English": "circle lower half filled",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s415",
+    "Value": "◓",
+    "Russian": "круг закрашен сверху",
+    "English": "circle upper half filled",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s416",
+    "Value": "▲",
+    "Russian": "закрашенный треугольник вверх",
+    "English": "filled up triangle",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s417",
+    "Value": "△",
+    "Russian": "пустой треугольник вверх",
+    "English": "outline up triangle",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s418",
+    "Value": "▼",
+    "Russian": "закрашенный треугольник вниз",
+    "English": "filled down triangle",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s419",
+    "Value": "▽",
+    "Russian": "пустой треугольник вниз",
+    "English": "outline down triangle",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s420",
+    "Value": "▶",
+    "Russian": "закрашенный треугольник вправо",
+    "English": "filled right triangle",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s421",
+    "Value": "▷",
+    "Russian": "пустой треугольник вправо",
+    "English": "outline right triangle",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s422",
+    "Value": "◀",
+    "Russian": "закрашенный треугольник влево",
+    "English": "filled left triangle",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s423",
+    "Value": "◁",
+    "Russian": "пустой треугольник влево",
+    "English": "outline left triangle",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s424",
+    "Value": "◆",
+    "Russian": "закрашенный ромб",
+    "English": "filled diamond",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s425",
+    "Value": "◇",
+    "Russian": "пустой ромб",
+    "English": "outline diamond",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s426",
+    "Value": "◈",
+    "Russian": "ромб с точкой",
+    "English": "diamond with inner diamond",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s427",
+    "Value": "★",
+    "Russian": "закрашенная звезда",
+    "English": "filled star",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s428",
+    "Value": "☆",
+    "Russian": "пустая звезда",
+    "English": "outline star",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s429",
+    "Value": "✦",
+    "Russian": "закрашенная четырёхлучевая звезда",
+    "English": "filled four pointed star",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s430",
+    "Value": "✧",
+    "Russian": "пустая четырёхлучевая звезда",
+    "English": "outline four pointed star",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s431",
+    "Value": "✓",
+    "Russian": "галочка",
+    "English": "check mark",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s432",
+    "Value": "✔",
+    "Russian": "жирная галочка",
+    "English": "heavy check mark",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s433",
+    "Value": "✕",
+    "Russian": "крестик умножения",
+    "English": "multiplication cross",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s434",
+    "Value": "✖",
+    "Russian": "жирный крестик умножения",
+    "English": "heavy multiplication cross",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s435",
+    "Value": "✗",
+    "Russian": "крестик отказ",
+    "English": "ballot cross",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s436",
+    "Value": "✘",
+    "Russian": "жирный крестик отказ",
+    "English": "heavy ballot cross",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s437",
+    "Value": "☐",
+    "Russian": "пустая клетка выбора",
+    "English": "empty ballot box",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s438",
+    "Value": "☑",
+    "Russian": "клетка с галочкой",
+    "English": "ballot box with check",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s439",
+    "Value": "☒",
+    "Russian": "клетка с крестиком",
+    "English": "ballot box with cross",
+    "Group": "shapes"
+  },
+  {
+    "Id": "s440",
+    "Value": "⌘",
+    "Russian": "клавиша command",
+    "English": "command key",
+    "Group": "technical"
+  },
+  {
+    "Id": "s441",
+    "Value": "⌥",
+    "Russian": "клавиша option alt",
+    "English": "option alt key",
+    "Group": "technical"
+  },
+  {
+    "Id": "s442",
+    "Value": "⌃",
+    "Russian": "клавиша control",
+    "English": "control key",
+    "Group": "technical"
+  },
+  {
+    "Id": "s443",
+    "Value": "⇧",
+    "Russian": "клавиша shift",
+    "English": "shift key",
+    "Group": "technical"
+  },
+  {
+    "Id": "s444",
+    "Value": "⇪",
+    "Russian": "клавиша caps lock",
+    "English": "caps lock key",
+    "Group": "technical"
+  },
+  {
+    "Id": "s445",
+    "Value": "⌫",
+    "Russian": "клавиша backspace",
+    "English": "backspace key",
+    "Group": "technical"
+  },
+  {
+    "Id": "s446",
+    "Value": "⌦",
+    "Russian": "клавиша delete",
+    "English": "delete key",
+    "Group": "technical"
+  },
+  {
+    "Id": "s447",
+    "Value": "⏎",
+    "Russian": "клавиша enter возврат",
+    "English": "enter return key",
+    "Group": "technical"
+  },
+  {
+    "Id": "s448",
+    "Value": "↵",
+    "Russian": "возврат каретки",
+    "English": "carriage return",
+    "Group": "technical"
+  },
+  {
+    "Id": "s449",
+    "Value": "⇥",
+    "Russian": "клавиша tab вправо",
+    "English": "right tab key",
+    "Group": "technical"
+  },
+  {
+    "Id": "s450",
+    "Value": "⇤",
+    "Russian": "табуляция влево",
+    "English": "left tab key",
+    "Group": "technical"
+  },
+  {
+    "Id": "s451",
+    "Value": "⎋",
+    "Russian": "клавиша escape",
+    "English": "escape key",
+    "Group": "technical"
+  },
+  {
+    "Id": "s452",
+    "Value": "⌂",
+    "Russian": "домой home",
+    "English": "home key",
+    "Group": "technical"
+  },
+  {
+    "Id": "s453",
+    "Value": "⌀",
+    "Russian": "диаметр",
+    "English": "diameter",
+    "Group": "technical"
+  },
+  {
+    "Id": "s454",
+    "Value": "⌁",
+    "Russian": "электрическая стрелка",
+    "English": "electric arrow",
+    "Group": "technical"
+  },
+  {
+    "Id": "s455",
+    "Value": "⌈",
+    "Russian": "левый верхний угол потолок",
+    "English": "left ceiling",
+    "Group": "technical"
+  },
+  {
+    "Id": "s456",
+    "Value": "⌉",
+    "Russian": "правый верхний угол потолок",
+    "English": "right ceiling",
+    "Group": "technical"
+  },
+  {
+    "Id": "s457",
+    "Value": "⌊",
+    "Russian": "левый нижний угол пол",
+    "English": "left floor",
+    "Group": "technical"
+  },
+  {
+    "Id": "s458",
+    "Value": "⌋",
+    "Russian": "правый нижний угол пол",
+    "English": "right floor",
+    "Group": "technical"
+  },
+  {
+    "Id": "s459",
+    "Value": "〈",
+    "Russian": "левая угловая скобка",
+    "English": "left angle bracket",
+    "Group": "technical"
+  },
+  {
+    "Id": "s460",
+    "Value": "〉",
+    "Russian": "правая угловая скобка",
+    "English": "right angle bracket",
+    "Group": "technical"
+  },
+  {
+    "Id": "s461",
+    "Value": "⟨",
+    "Russian": "левая математическая угловая скобка",
+    "English": "mathematical left angle bracket",
+    "Group": "technical"
+  },
+  {
+    "Id": "s462",
+    "Value": "⟩",
+    "Russian": "правая математическая угловая скобка",
+    "English": "mathematical right angle bracket",
+    "Group": "technical"
+  },
+  {
+    "Id": "s463",
+    "Value": "℃",
+    "Russian": "градусы цельсия",
+    "English": "degrees Celsius",
+    "Group": "technical"
+  },
+  {
+    "Id": "s464",
+    "Value": "℉",
+    "Russian": "градусы фаренгейта",
+    "English": "degrees Fahrenheit",
+    "Group": "technical"
+  },
+  {
+    "Id": "s465",
+    "Value": "µ",
+    "Russian": "микро приставка",
+    "English": "micro prefix",
+    "Group": "technical"
+  },
+  {
+    "Id": "s466",
+    "Value": "ℓ",
+    "Russian": "литр рукописная эл",
+    "English": "script litre",
+    "Group": "technical"
+  },
+  {
+    "Id": "s467",
+    "Value": "℅",
+    "Russian": "через посредника care of",
+    "English": "care of",
+    "Group": "technical"
+  },
+  {
+    "Id": "s468",
+    "Value": "℮",
+    "Russian": "оценённое количество",
+    "English": "estimated quantity",
+    "Group": "technical"
+  },
+  {
+    "Id": "s469",
+    "Value": "℞",
+    "Russian": "рецепт",
+    "English": "prescription",
+    "Group": "technical"
+  },
+  {
+    "Id": "s470",
+    "Value": "℠",
+    "Russian": "знак обслуживания",
+    "English": "service mark",
+    "Group": "technical"
+  },
+  {
+    "Id": "s471",
+    "Value": "℗",
+    "Russian": "авторское право фонограммы",
+    "English": "sound recording copyright",
+    "Group": "technical"
+  },
+  {
+    "Id": "s472",
+    "Value": "℡",
+    "Russian": "телефон",
+    "English": "telephone sign",
+    "Group": "technical"
+  },
+  {
+    "Id": "s473",
+    "Value": "℻",
+    "Russian": "факс",
+    "English": "facsimile sign",
+    "Group": "technical"
+  },
+  {
+    "Id": "s474",
+    "Value": "ⅰ",
+    "Russian": "римская единица строчная",
+    "English": "lowercase Roman one",
+    "Group": "technical"
+  },
+  {
+    "Id": "s475",
+    "Value": "ⅱ",
+    "Russian": "римская двойка строчная",
+    "English": "lowercase Roman two",
+    "Group": "technical"
+  },
+  {
+    "Id": "s476",
+    "Value": "ⅲ",
+    "Russian": "римская тройка строчная",
+    "English": "lowercase Roman three",
+    "Group": "technical"
+  },
+  {
+    "Id": "s477",
+    "Value": "ⅳ",
+    "Russian": "римская четвёрка строчная",
+    "English": "lowercase Roman four",
+    "Group": "technical"
+  },
+  {
+    "Id": "s478",
+    "Value": "ⅴ",
+    "Russian": "римская пятёрка строчная",
+    "English": "lowercase Roman five",
+    "Group": "technical"
+  },
+  {
+    "Id": "s479",
+    "Value": "Ⅰ",
+    "Russian": "римская единица",
+    "English": "Roman one",
+    "Group": "technical"
+  },
+  {
+    "Id": "s480",
+    "Value": "Ⅱ",
+    "Russian": "римская двойка",
+    "English": "Roman two",
+    "Group": "technical"
+  },
+  {
+    "Id": "s481",
+    "Value": "Ⅲ",
+    "Russian": "римская тройка",
+    "English": "Roman three",
+    "Group": "technical"
+  },
+  {
+    "Id": "s482",
+    "Value": "Ⅳ",
+    "Russian": "римская четвёрка",
+    "English": "Roman four",
+    "Group": "technical"
+  },
+  {
+    "Id": "s483",
+    "Value": "Ⅴ",
+    "Russian": "римская пятёрка",
+    "English": "Roman five",
+    "Group": "technical"
+  },
+  {
+    "Id": "s484",
+    "Value": "Ⅵ",
+    "Russian": "римская шестёрка",
+    "English": "Roman six",
+    "Group": "technical"
+  },
+  {
+    "Id": "s485",
+    "Value": "Ⅶ",
+    "Russian": "римская семёрка",
+    "English": "Roman seven",
+    "Group": "technical"
+  },
+  {
+    "Id": "s486",
+    "Value": "Ⅷ",
+    "Russian": "римская восьмёрка",
+    "English": "Roman eight",
+    "Group": "technical"
+  },
+  {
+    "Id": "s487",
+    "Value": "Ⅸ",
+    "Russian": "римская девятка",
+    "English": "Roman nine",
+    "Group": "technical"
+  },
+  {
+    "Id": "s488",
+    "Value": "Ⅹ",
+    "Russian": "римская десятка",
+    "English": "Roman ten",
+    "Group": "technical"
+  },
+  {
+    "Id": "s489",
+    "Value": "Ⅺ",
+    "Russian": "римская одиннадцать",
+    "English": "Roman eleven",
+    "Group": "technical"
+  },
+  {
+    "Id": "s490",
+    "Value": "Ⅻ",
+    "Russian": "римская двенадцать",
+    "English": "Roman twelve",
+    "Group": "technical"
+  }
+]

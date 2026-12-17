@@ -1,0 +1,288 @@
+<Window x:Class="Lethen.App.Views.SettingsWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:behavior="clr-namespace:Lethen.App.Services" xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework" Title="{DynamicResource Settings}" Width="920" Height="720" WindowStartupLocation="CenterOwner" WindowStyle="None" ResizeMode="CanResize" MinWidth="640" MinHeight="480">
+ <Window.Resources><BooleanToVisibilityConverter x:Key="SettingsBoolVisibility"/>
+ <DataTemplate x:Key="SettingsActionContent">
+  <StackPanel Orientation="Horizontal">
+   <Path Style="{StaticResource VectorIcon}" Data="{Binding Tag, RelativeSource={RelativeSource AncestorType=Button}}" Margin="0,0,8,0" VerticalAlignment="Center"/>
+   <TextBlock Text="{Binding}" VerticalAlignment="Center"/>
+  </StackPanel>
+ </DataTemplate>
+ <Style x:Key="SettingsNav" TargetType="Button" BasedOn="{StaticResource NavButton}">
+ <Setter Property="Padding" Value="9,8"/><Setter Property="Margin" Value="0,2"/><Setter Property="HorizontalContentAlignment" Value="Stretch"/>
+ <Setter Property="Template"><Setter.Value><ControlTemplate TargetType="Button"><Border x:Name="NavSurface" Padding="{TemplateBinding Padding}" Background="{TemplateBinding Background}" CornerRadius="11"><ContentPresenter/></Border><ControlTemplate.Triggers>
+ <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="NavSurface" Property="Background" Value="{DynamicResource ControlHover}"/></Trigger>
+ <Trigger Property="Selector.IsSelected" Value="True"><Setter TargetName="NavSurface" Property="Background" Value="{DynamicResource AccentSoft}"/><Setter Property="Foreground" Value="{DynamicResource Accent}"/></Trigger>
+ </ControlTemplate.Triggers></ControlTemplate></Setter.Value></Setter>
+</Style></Window.Resources>
+ <shell:WindowChrome.WindowChrome><shell:WindowChrome CaptionHeight="36" ResizeBorderThickness="5" GlassFrameThickness="0" CornerRadius="0"/></shell:WindowChrome.WindowChrome>
+ <Grid><Grid.RowDefinitions><RowDefinition Height="36"/><RowDefinition Height="*"/></Grid.RowDefinitions>
+  <Border Grid.RowSpan="2" Width="1" HorizontalAlignment="Left" Margin="209,0,0,0" Background="{DynamicResource Border}" IsHitTestVisible="False"/>
+  <DockPanel Background="Transparent"><Button DockPanel.Dock="Right" Style="{StaticResource CloseCaptionButton}" Width="44" Height="36" shell:WindowChrome.IsHitTestVisibleInChrome="True" Click="Close_Click" ToolTip="{DynamicResource CloseDetails}" AutomationProperties.Name="{DynamicResource CloseDetails}"><Path Data="{StaticResource IconClose}" Style="{StaticResource VectorIcon}"/></Button><TextBlock Text="{DynamicResource Settings}" FontSize="12" Foreground="{DynamicResource Muted}" VerticalAlignment="Center" Margin="16,0"/></DockPanel>
+  <Grid x:Name="SettingsDialogBackdrop" Grid.Row="1">
+   <Grid.Style>
+    <Style TargetType="Grid">
+     <Style.Triggers>
+      <MultiDataTrigger>
+       <MultiDataTrigger.Conditions>
+        <Condition Binding="{Binding (behavior:ThemeService.AcrylicActive), RelativeSource={RelativeSource AncestorType=Window}}" Value="True"/>
+        <Condition Binding="{Binding Visibility, ElementName=RemoveVoiceOverlay}" Value="Visible"/>
+       </MultiDataTrigger.Conditions>
+       <Setter Property="Effect" Value="{StaticResource DialogBackdropBlur}"/>
+      </MultiDataTrigger>
+      <MultiDataTrigger>
+       <MultiDataTrigger.Conditions>
+        <Condition Binding="{Binding (behavior:ThemeService.AcrylicActive), RelativeSource={RelativeSource AncestorType=Window}}" Value="True"/>
+        <Condition Binding="{Binding Visibility, ElementName=HotkeyRecorderOverlay}" Value="Visible"/>
+       </MultiDataTrigger.Conditions>
+       <Setter Property="Effect" Value="{StaticResource DialogBackdropBlur}"/>
+      </MultiDataTrigger>
+     </Style.Triggers>
+    </Style>
+   </Grid.Style>
+   <Grid.ColumnDefinitions><ColumnDefinition Width="210"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions>
+   <Border Padding="16,16">
+    <StackPanel>
+     <Grid Margin="0,0,0,18"><TextBox x:Name="SettingsSearchBox" TextChanged="SearchSettings_Changed" AutomationProperties.Name="{DynamicResource SettingsSearch}"/>
+      <TextBlock x:Name="SettingsSearchPlaceholder" Text="{DynamicResource SettingsSearch}" Foreground="{DynamicResource Muted}" Margin="10,0" VerticalAlignment="Center" IsHitTestVisible="False"><TextBlock.Style><Style TargetType="TextBlock"><Setter Property="Visibility" Value="Collapsed"/><Style.Triggers><MultiDataTrigger><MultiDataTrigger.Conditions><Condition Binding="{Binding Text,ElementName=SettingsSearchBox}" Value=""/><Condition Binding="{Binding IsKeyboardFocusWithin,ElementName=SettingsSearchBox}" Value="False"/></MultiDataTrigger.Conditions><Setter Property="Visibility" Value="Visible"/></MultiDataTrigger></Style.Triggers></Style></TextBlock.Style></TextBlock>
+     </Grid>
+     <Button Tag="general" Style="{StaticResource SettingsNav}" Click="Section_Click" AutomationProperties.Name="{DynamicResource SettingsGeneral}"><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="24"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions><Path Data="{StaticResource IconSettingsGeneral}" Width="16" Height="16" Stretch="Uniform" VerticalAlignment="Center" HorizontalAlignment="Left" Fill="{Binding Foreground,RelativeSource={RelativeSource AncestorType=Button}}"/><TextBlock Grid.Column="1" Text="{DynamicResource SettingsGeneral}" VerticalAlignment="Center" FontSize="13" Foreground="{Binding Foreground,RelativeSource={RelativeSource AncestorType=Button}}"/></Grid></Button>
+     <Button Tag="history" Style="{StaticResource SettingsNav}" Click="Section_Click" AutomationProperties.Name="{DynamicResource SettingsHistory}"><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="24"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions><Path Data="{StaticResource IconPrivacy}" Width="16" Height="16" Stretch="Uniform" VerticalAlignment="Center" HorizontalAlignment="Left" Fill="{Binding Foreground,RelativeSource={RelativeSource AncestorType=Button}}"/><TextBlock Grid.Column="1" Text="{DynamicResource SettingsHistory}" VerticalAlignment="Center" FontSize="13" Foreground="{Binding Foreground,RelativeSource={RelativeSource AncestorType=Button}}"/></Grid></Button>
+     <Button Tag="modules" Style="{StaticResource SettingsNav}" Click="Section_Click" AutomationProperties.Name="{DynamicResource LocalModules}"><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="24"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions><Path Data="{StaticResource IconModules}" Width="16" Height="16" Stretch="Uniform" VerticalAlignment="Center" HorizontalAlignment="Left" Fill="{Binding Foreground,RelativeSource={RelativeSource AncestorType=Button}}"/><TextBlock Grid.Column="1" Text="{DynamicResource LocalModules}" VerticalAlignment="Center" FontSize="13" Foreground="{Binding Foreground,RelativeSource={RelativeSource AncestorType=Button}}"/></Grid></Button>
+     <Border Height="1" Background="{DynamicResource Border}" Margin="9,16,9,12"/><Button Tag="about" Style="{StaticResource SettingsNav}" Click="Section_Click" AutomationProperties.Name="{DynamicResource SettingsAbout}"><Grid><Grid.ColumnDefinitions><ColumnDefinition Width="24"/><ColumnDefinition Width="*"/></Grid.ColumnDefinitions><Path Data="{StaticResource IconInfo}" Width="16" Height="16" Stretch="Uniform" VerticalAlignment="Center" HorizontalAlignment="Left" Fill="{Binding Foreground,RelativeSource={RelativeSource AncestorType=Button}}"/><TextBlock Grid.Column="1" Text="{DynamicResource SettingsAbout}" VerticalAlignment="Center" FontSize="13" Foreground="{Binding Foreground,RelativeSource={RelativeSource AncestorType=Button}}"/></Grid></Button>
+    </StackPanel>
+   </Border>
+   <Grid Grid.Column="1" Margin="16,12,16,16"><Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+    <TextBlock x:Name="SectionHeading" Text="{DynamicResource SettingsGeneral}" FontSize="24" FontWeight="SemiBold" Margin="0,0,0,12"/>
+    <Grid Grid.Row="1">
+     <ScrollViewer Style="{StaticResource HistoryScrollViewer}" Margin="0,0,-12,0" Padding="0,0,10,0" x:Name="SettingsScroll" behavior:SmoothScrollBehavior.Enabled="True" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled"><StackPanel x:Name="SettingsSections" Margin="0">
+    <StackPanel Tag="general" Margin="0,0,0,12">
+    <StackPanel Orientation="Horizontal" Margin="0,16,0,6"><Path Data="{StaticResource IconAppearance}" Width="16" Height="16" Fill="{DynamicResource Ink}" VerticalAlignment="Center" Margin="0,0,8,0"/><TextBlock Text="{DynamicResource Appearance}" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center"/></StackPanel>
+    <Border Style="{StaticResource Card}" Padding="12">
+     <StackPanel>
+    <Label Content="{DynamicResource AccentColor}"/>
+    <WrapPanel Margin="0,0,0,8">
+     <Button Background="#FF0A3D" Tag="#FF0A3D" Click="Accent_Click" AutomationProperties.ItemType="AccentSwatch" Style="{StaticResource AccentSwatch}" Width="32" Height="32" Margin="0,0,8,0" AutomationProperties.Name="Crimson"/>
+     <Button Background="#60CDFF" Tag="#60CDFF" Click="Accent_Click" AutomationProperties.ItemType="AccentSwatch" Style="{StaticResource AccentSwatch}" Width="32" Height="32" Margin="0,0,8,0" AutomationProperties.Name="Blue"/>
+     <Button Background="#C5A0F4" Tag="#C5A0F4" Click="Accent_Click" AutomationProperties.ItemType="AccentSwatch" Style="{StaticResource AccentSwatch}" Width="32" Height="32" Margin="0,0,8,0" AutomationProperties.Name="Lavender"/>
+     <Button Background="#CCFF00" Tag="#CCFF00" Click="Accent_Click" AutomationProperties.ItemType="AccentSwatch" Style="{StaticResource AccentSwatch}" Width="32" Height="32" Margin="0,0,8,0" AutomationProperties.Name="Lime"/>
+     <Button Background="#23CE6B" Tag="#23CE6B" Click="Accent_Click" AutomationProperties.ItemType="AccentSwatch" Style="{StaticResource AccentSwatch}" Width="32" Height="32" Margin="0,0,8,0" AutomationProperties.Name="Green"/>
+     <TextBox x:Name="AccentInput" TextChanged="AccentTextChanged" Text="{Binding Accent,UpdateSourceTrigger=PropertyChanged}" Width="106" MaxLength="7" Margin="0,0,8,0" AutomationProperties.Name="{DynamicResource AccentColor}"/>
+     <Button Tag="{StaticResource IconAppearance}" ContentTemplate="{StaticResource SettingsActionContent}" Content="{DynamicResource AccentCustom}" Click="ChooseAccent_Click" Margin="0,0,8,0"/>
+    </WrapPanel>
+    <TextBlock Text="{DynamicResource ThemeSystemHelp}" Style="{StaticResource Caption}" Margin="0,0,0,8"/>
+    <Grid><Grid.ColumnDefinitions><ColumnDefinition/><ColumnDefinition Width="16"/><ColumnDefinition/></Grid.ColumnDefinitions>
+     <StackPanel><Label Content="{DynamicResource Theme}" Target="{Binding ElementName=ThemePicker}"/><ComboBox x:Name="ThemePicker" ItemsSource="{Binding Themes}" DisplayMemberPath="Label" SelectedValuePath="Value" SelectedValue="{Binding ThemeChoice}" SelectionChanged="Theme_Changed" AutomationProperties.Name="{DynamicResource Theme}"/></StackPanel>
+     <StackPanel Grid.Column="2"><Label Content="{DynamicResource Language}" Target="{Binding ElementName=LanguagePicker}"/><ComboBox x:Name="LanguagePicker" ItemsSource="{Binding Languages}" DisplayMemberPath="Label" SelectedValuePath="Value" SelectedValue="{Binding Language}" AutomationProperties.Name="{DynamicResource Language}"/><TextBlock Text="{DynamicResource LanguageHelp}" Style="{StaticResource Caption}" Margin="0,4,0,0"/></StackPanel>
+    </Grid>
+    <TextBlock x:Name="MaterialHelpText" Style="{StaticResource Caption}" Margin="0,6,0,0"/>
+     </StackPanel>
+    </Border>
+
+    </StackPanel>
+    <StackPanel Tag="general" Margin="0,0,0,12">
+    <StackPanel Orientation="Horizontal" Margin="0,16,0,6"><Path Data="{StaticResource IconHotkey}" Width="16" Height="16" Fill="{DynamicResource Ink}" VerticalAlignment="Center" Margin="0,0,8,0"/><TextBlock Text="{DynamicResource ShortcutLabel}" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center"/></StackPanel>
+    <Border Style="{StaticResource Card}" Padding="12">
+     <StackPanel>
+    <Button x:Name="ShortcutButton" Click="EditShortcut_Click" HorizontalContentAlignment="Stretch" ToolTip="{DynamicResource EditShortcut}">
+     <DockPanel><Path DockPanel.Dock="Right" Data="{StaticResource IconEdit}" Style="{StaticResource VectorIcon}" Margin="14,0,0,0"/><TextBlock Text="{Binding HotkeyLabel}" FontWeight="SemiBold"/></DockPanel>
+    </Button>
+    <TextBlock Text="{DynamicResource ShortcutAltNotice}" Style="{StaticResource Caption}" Visibility="{Binding IsAltOnlyShortcut,Converter={StaticResource SettingsBoolVisibility}}" Margin="0,8,0,0"/>
+    <TextBlock Text="{DynamicResource ShortcutHelp}" Style="{StaticResource Caption}" Margin="0,8,0,8"/>
+     </StackPanel>
+    </Border>
+
+    </StackPanel>
+    <StackPanel Tag="general" Margin="0,0,0,12">
+    <StackPanel Orientation="Horizontal" Margin="0,16,0,6"><Path Data="{StaticResource IconSettings}" Width="16" Height="16" Fill="{DynamicResource Ink}" VerticalAlignment="Center" Margin="0,0,8,0"/><TextBlock Text="{DynamicResource TrayAction}" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center"/></StackPanel>
+    <Border Style="{StaticResource Card}" Padding="12"><ComboBox ItemsSource="{Binding TrayActions}" DisplayMemberPath="Label" SelectedValuePath="Value" SelectedValue="{Binding TrayAction}" AutomationProperties.Name="{DynamicResource TrayAction}"/></Border>
+
+    </StackPanel>
+    <StackPanel Tag="general" Margin="0,0,0,12">
+    <StackPanel Orientation="Horizontal" Margin="0,16,0,6"><Path Data="{StaticResource IconAutostart}" Width="16" Height="16" Fill="{DynamicResource Ink}" VerticalAlignment="Center" Margin="0,0,8,0"/><TextBlock Text="{DynamicResource Startup}" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center"/></StackPanel>
+    <Border Style="{StaticResource Card}" Padding="12">
+     <StackPanel>
+    <CheckBox Content="{DynamicResource StartupToggle}" IsChecked="{Binding AutostartRequested}"/>
+    <TextBlock Text="{DynamicResource StartupHelp}" Style="{StaticResource Caption}" Margin="0,8,0,8"/>
+    <Button Tag="{StaticResource IconCheck}" ContentTemplate="{StaticResource SettingsActionContent}" Content="{DynamicResource ApplyStartup}" Click="ApplyStartup_Click" HorizontalAlignment="Left"/>
+    <TextBlock x:Name="StartupStatus" Style="{StaticResource Caption}" Margin="0,8,0,0"/>
+     </StackPanel>
+    </Border>
+
+    </StackPanel>
+    <StackPanel Tag="modules" Margin="0,0,0,12">
+    <StackPanel Orientation="Horizontal" Margin="0,16,0,6"><Path Data="{StaticResource IconEmoji}" Width="16" Height="16" Fill="{DynamicResource Ink}" VerticalAlignment="Center" Margin="0,0,8,0"/><TextBlock Text="{DynamicResource SymbolModulesTitle}" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center"/></StackPanel>
+    <Border Style="{StaticResource Card}" Padding="12">
+     <StackPanel>
+    <CheckBox Content="{DynamicResource EmojiTab}" IsChecked="{Binding EnableEmoji}"/>
+    <CheckBox Content="{DynamicResource SymbolsTab}" IsChecked="{Binding EnableSymbols}" Margin="0,6,0,0"/>
+    <TextBlock Text="{DynamicResource LocalModulesHelp}" Style="{StaticResource Caption}" Margin="0,8,0,8"/>
+     </StackPanel>
+    </Border>
+
+    </StackPanel>
+    <StackPanel Tag="general" Margin="0,0,0,12">
+     <StackPanel Orientation="Horizontal" Margin="0,16,0,6"><Path Data="{StaticResource IconScreenshot}" Width="16" Height="16" Fill="{DynamicResource Ink}" VerticalAlignment="Center" Margin="0,0,8,0"/><TextBlock Text="{DynamicResource ShotTitle}" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center"/></StackPanel>
+     <Border Style="{StaticResource Card}" Padding="12"><StackPanel>
+      <CheckBox Content="{DynamicResource ShotEnable}" IsChecked="{Binding ScreenshotEnabled}"/>
+      <Button Click="EditScreenshotShortcut_Click" HorizontalContentAlignment="Stretch" Margin="0,10,0,0"><DockPanel><Path DockPanel.Dock="Right" Data="{StaticResource IconEdit}" Style="{StaticResource VectorIcon}" Margin="14,0,0,0"/><TextBlock Text="{Binding ScreenshotHotkeyLabel}"/></DockPanel></Button>
+      <Button Tag="{StaticResource IconScreenshot}" ContentTemplate="{StaticResource SettingsActionContent}" Content="{DynamicResource ShotStart}" Click="StartScreenshot_Click" HorizontalAlignment="Left" Margin="0,10,0,0"/>
+      <TextBlock Text="{DynamicResource ShotExternal}" Margin="0,12,0,6"/>
+      <TextBlock Text="{Binding ImageEditorPath}" Style="{StaticResource Caption}" TextTrimming="CharacterEllipsis"/>
+      <WrapPanel Margin="0,8,0,0"><Button Tag="{StaticResource ShotIconExternal}" ContentTemplate="{StaticResource SettingsActionContent}" Content="{DynamicResource ShotChooseEditor}" Click="ChooseImageEditor_Click" Margin="0,0,8,0"/><Button Tag="{StaticResource IconClearAction}" ContentTemplate="{StaticResource SettingsActionContent}" Content="{DynamicResource ShotClearEditor}" Click="ClearImageEditor_Click"/></WrapPanel>
+      <Expander Header="{DynamicResource SettingsDetails}" Margin="0,8,0,0"><TextBlock Text="{DynamicResource ShotHelp}" Style="{StaticResource Caption}"/></Expander>
+     </StackPanel></Border>
+    </StackPanel>
+    <StackPanel x:Name="OcrSection" Tag="modules" Margin="0,0,0,12">
+     <StackPanel Orientation="Horizontal" Margin="0,16,0,6"><Path Data="{StaticResource ShotIconText}" Width="16" Height="16" Fill="{DynamicResource Ink}" VerticalAlignment="Center" Margin="0,0,8,0"/><TextBlock Text="{DynamicResource OcrTitle}" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center"/></StackPanel>
+     <Border Style="{StaticResource Card}" Padding="12"><StackPanel>
+      <TextBlock Text="{DynamicResource OcrSummary}" Style="{StaticResource Caption}" Margin="0,0,0,10"/>
+      <CheckBox Content="{DynamicResource OcrEnable}" IsChecked="{Binding OcrEnabled}"/>
+      <Button Tag="{StaticResource IconDownload}" ContentTemplate="{StaticResource SettingsActionContent}" x:Name="DownloadOcrButton" Content="{DynamicResource OcrDownload}" Click="DownloadOcr_Click" HorizontalAlignment="Left" Margin="0,10,0,0"/>
+      <Button Tag="{StaticResource IconDelete}" ContentTemplate="{StaticResource SettingsActionContent}" x:Name="DeleteOcrButton" Content="{DynamicResource OcrRemove}" Click="DeleteOcr_Click" HorizontalAlignment="Left" Margin="0,6,0,0"/>
+      <TextBlock x:Name="OcrDownloadStatus" Style="{StaticResource Caption}" Margin="0,6,0,8"/>
+      <Button Click="EditOcrShortcut_Click" HorizontalContentAlignment="Stretch" ToolTip="{DynamicResource EditShortcut}"><DockPanel><Path DockPanel.Dock="Right" Data="{StaticResource IconEdit}" Style="{StaticResource VectorIcon}" Margin="14,0,0,0"/><TextBlock Text="{Binding OcrHotkeyLabel}"/></DockPanel></Button>
+      <Button Tag="{StaticResource ShotIconText}" ContentTemplate="{StaticResource SettingsActionContent}" x:Name="StartOcrButton" Content="{DynamicResource OcrStart}" Click="StartOcr_Click" HorizontalAlignment="Left" Margin="0,10,0,0"/>
+      <Expander Header="{DynamicResource SettingsDetails}" Margin="0,8,0,0"><TextBlock Text="{DynamicResource OcrHelp}" Style="{StaticResource Caption}"/></Expander>
+     </StackPanel></Border>
+    </StackPanel>
+    <StackPanel Tag="modules" Margin="0,0,0,12">
+    <StackPanel Orientation="Horizontal" Margin="0,16,0,6"><Path Data="{StaticResource IconAudio}" Width="16" Height="16" Fill="{DynamicResource Ink}" VerticalAlignment="Center" Margin="0,0,8,0"/><TextBlock Text="{DynamicResource VoiceTitle}" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center"/></StackPanel>
+    <Border Style="{StaticResource Card}" Padding="12">
+     <StackPanel>
+      <Label Content="{DynamicResource VoiceModel}"/>
+      <ComboBox x:Name="VoiceModelPicker" ItemsSource="{Binding VoiceModels}" DisplayMemberPath="Label" SelectedValuePath="Value" SelectedValue="{Binding VoiceEngine}" SelectionChanged="VoiceModel_Changed" AutomationProperties.Name="{DynamicResource VoiceModel}"/>
+      <TextBlock Text="{Binding VoiceModelHelp}" Style="{StaticResource Caption}" Margin="0,6,0,10"/>
+      <CheckBox Content="{DynamicResource VoiceEnable}" IsChecked="{Binding VoiceEnabled}"/>
+      <Button Tag="{StaticResource IconDownload}" ContentTemplate="{StaticResource SettingsActionContent}" x:Name="DownloadVoiceButton" Content="{DynamicResource VoiceDownload}" Click="DownloadVoice_Click" HorizontalAlignment="Left" Margin="0,10,0,0"/>
+      <Button Tag="{StaticResource IconDelete}" ContentTemplate="{StaticResource SettingsActionContent}" x:Name="DeleteVoiceButton" Content="{DynamicResource VoiceRemove}" Click="DeleteVoice_Click" HorizontalAlignment="Left" Margin="0,6,0,0"/>
+      <TextBlock x:Name="VoiceDownloadStatus" Style="{StaticResource Caption}" Margin="0,6,0,8"/>
+      <Label Content="{DynamicResource VoiceMicrophone}"/><ComboBox ItemsSource="{Binding Microphones}" DisplayMemberPath="Label" SelectedValuePath="Value" SelectedValue="{Binding VoiceDeviceName}" AutomationProperties.Name="{DynamicResource VoiceMicrophone}"/>
+      <Label Content="{DynamicResource VoiceLanguage}"/><ComboBox IsEnabled="{Binding IsMultilingualVoice}" ItemsSource="{Binding VoiceLanguages}" DisplayMemberPath="Label" SelectedValuePath="Value" SelectedValue="{Binding VoiceLanguage}" AutomationProperties.Name="{DynamicResource VoiceLanguage}"/>
+      <Button Click="EditVoiceShortcut_Click" HorizontalContentAlignment="Stretch" Margin="0,10,0,6" ToolTip="{DynamicResource EditShortcut}"><DockPanel><Path DockPanel.Dock="Right" Data="{StaticResource IconEdit}" Style="{StaticResource VectorIcon}" Margin="14,0,0,0"/><TextBlock Text="{Binding VoiceHotkeyLabel}"/></DockPanel></Button>
+      <CheckBox Content="{DynamicResource VoiceQuickInsert}" IsChecked="{Binding VoiceQuickInsert}"/>
+      <Button Tag="{StaticResource IconAudio}" ContentTemplate="{StaticResource SettingsActionContent}" Content="{DynamicResource VoiceStart}" Click="StartVoice_Click" HorizontalAlignment="Left" Margin="0,10,0,0"/>
+      <Expander Header="{DynamicResource SettingsDetails}" Margin="0,8,0,0"><TextBlock Text="{DynamicResource VoiceHelp}" Style="{StaticResource Caption}"/></Expander>
+     </StackPanel>
+    </Border>
+
+    </StackPanel>
+    <StackPanel Tag="history" Margin="0,0,0,12">
+    <StackPanel Orientation="Horizontal" Margin="0,16,0,6"><Path Data="{StaticResource IconRetention}" Width="16" Height="16" Fill="{DynamicResource Ink}" VerticalAlignment="Center" Margin="0,0,8,0"/><TextBlock Text="{DynamicResource HistoryStorage}" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center"/></StackPanel>
+    <Border Style="{StaticResource Card}" Padding="12">
+     <StackPanel>
+    <ComboBox ItemsSource="{Binding RetentionChoices}" DisplayMemberPath="Label" SelectedValuePath="Value" SelectedValue="{Binding HistoryRetention}" AutomationProperties.Name="{DynamicResource HistoryStorage}"/>
+    <TextBlock Text="{DynamicResource HistoryStorageHelp}" Style="{StaticResource Caption}" Margin="0,8,0,8"/>
+    <TextBlock Text="{DynamicResource HistoryStorageLocation}" Style="{StaticResource Caption}" Margin="0,8,0,0"/>
+     </StackPanel>
+    </Border>
+
+    </StackPanel>
+    <StackPanel x:Name="HistoryPasswordPanel" Tag="history" Margin="0,0,0,12">
+    <StackPanel Orientation="Horizontal" Margin="0,16,0,6"><Path Data="{StaticResource IconProfiles}" Width="16" Height="16" Fill="{DynamicResource Ink}" VerticalAlignment="Center" Margin="0,0,8,0"/><TextBlock Text="{DynamicResource ProfilesTitle}" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center"/></StackPanel>
+    <Border Style="{StaticResource Card}" Padding="12" Margin="0,0,0,6">
+     <StackPanel>
+      <TextBlock x:Name="CurrentProfileText" Style="{StaticResource Caption}"/>
+      <WrapPanel Margin="0,8,0,0">
+       <Button Tag="{StaticResource IconAdd}" ContentTemplate="{StaticResource SettingsActionContent}" Content="{DynamicResource ProfilesCreate}" Click="CreateProfile_Click" Margin="0,0,8,8"/>
+       <Button Tag="{StaticResource IconEdit}" ContentTemplate="{StaticResource SettingsActionContent}" x:Name="RenameProfileButton" Content="{DynamicResource ProfilesRename}" Click="RenameProfile_Click" Margin="0,0,8,8"/>
+       <Button Tag="{StaticResource IconSwitchProfile}" ContentTemplate="{StaticResource SettingsActionContent}" Content="{DynamicResource ProfilesSwitch}" Click="SwitchProfile_Click" Margin="0,0,8,8"/>
+       <Button Tag="{StaticResource IconDelete}" ContentTemplate="{StaticResource SettingsActionContent}" Content="{DynamicResource ProfilesDelete}" Click="DeleteProfile_Click" Margin="0,0,0,8"/>
+      </WrapPanel>
+      <Expander Header="{DynamicResource SettingsDetails}">
+       <TextBlock Text="{DynamicResource ProfilesDetails}" Style="{StaticResource Caption}"/>
+      </Expander>
+      <TextBlock x:Name="ProfileCreationStatus" Style="{StaticResource Caption}" Margin="0,6,0,0" Visibility="Collapsed"/>
+     </StackPanel>
+    </Border>
+    <StackPanel Orientation="Horizontal" Margin="0,16,0,6"><Path Data="{StaticResource IconEncryption}" Width="16" Height="16" Fill="{DynamicResource Ink}" VerticalAlignment="Center" Margin="0,0,8,0"/><TextBlock Text="{DynamicResource EncryptionTitle}" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center"/></StackPanel>
+    <Border Style="{StaticResource Card}" Padding="12">
+     <StackPanel>
+      <TextBlock x:Name="HistoryPasswordStatus" Style="{StaticResource Caption}"/>
+      <Button Tag="{StaticResource IconEncryption}" ContentTemplate="{StaticResource SettingsActionContent}" x:Name="ProtectHistoryButton" Content="{DynamicResource EncryptionCreate}" Click="ProtectHistory_Click" HorizontalAlignment="Left" Margin="0,8,0,0"/>
+      <Button Tag="{StaticResource IconEncryption}" ContentTemplate="{StaticResource SettingsActionContent}" x:Name="ChangeHistoryPasswordButton" Content="{DynamicResource EncryptionResetPassword}" Click="ChangeHistoryPassword_Click" HorizontalAlignment="Left" Margin="0,8,0,0"/>
+      <Button Tag="{StaticResource IconSave}" ContentTemplate="{StaticResource SettingsActionContent}" x:Name="BackupHistoryButton" Content="{DynamicResource EncryptionBackup}" Click="BackupProtectedHistory_Click" HorizontalAlignment="Left" Margin="0,8,0,0"/>
+      <Button x:Name="ProfileStartupButton" Click="ProfileStartup_Click" HorizontalAlignment="Left" Margin="0,8,0,0"/>
+     </StackPanel>
+    </Border>
+    </StackPanel>
+    <StackPanel Tag="history" Margin="0,0,0,12">
+    <StackPanel Orientation="Horizontal" Margin="0,16,0,6"><Path Data="{StaticResource IconPrivacy}" Width="16" Height="16" Fill="{DynamicResource Ink}" VerticalAlignment="Center" Margin="0,0,8,0"/><TextBlock Text="{DynamicResource Protection}" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center"/></StackPanel>
+    <Border Style="{StaticResource Card}" Padding="12">
+     <StackPanel>
+    <CheckBox Content="{DynamicResource ExcludeManagers}" IsChecked="{Binding ExcludePasswordManagers}"/>
+    <TextBlock Text="{DynamicResource ManagerHelp}" Style="{StaticResource Caption}" Margin="0,8,0,8"/>
+    <ComboBox Margin="0,10,0,0" ItemsSource="{Binding SensitiveModes}" DisplayMemberPath="Label" SelectedValuePath="Value" SelectedValue="{Binding SensitiveMode}" AutomationProperties.Name="{DynamicResource Protection}"/>
+    <DockPanel Margin="0,10,0,0" Visibility="{Binding ShowSensitiveTimer,Converter={StaticResource SettingsBoolVisibility}}">
+     <TextBox DockPanel.Dock="Right" Width="64" Text="{Binding SensitiveSeconds,UpdateSourceTrigger=PropertyChanged}" AutomationProperties.Name="{DynamicResource SensitiveTTL}"/>
+     <TextBlock Text="{DynamicResource SensitiveTTL}" VerticalAlignment="Center"/>
+    </DockPanel>
+    <TextBlock Text="{Binding SensitiveModeHelp}" Style="{StaticResource Caption}" Margin="0,8,0,0"/><TextBlock Text="{DynamicResource PasswordDetectionNotice}" Style="{StaticResource Caption}" Margin="0,6,0,0"/>
+     </StackPanel>
+    </Border>
+
+    </StackPanel>
+    <StackPanel Tag="history" Margin="0,0,0,12">
+    <StackPanel Orientation="Horizontal" Margin="0,16,0,6"><Path Data="{StaticResource IconExcludedApps}" Width="16" Height="16" Fill="{DynamicResource Ink}" VerticalAlignment="Center" Margin="0,0,8,0"/><TextBlock Text="{DynamicResource ExcludedApps}" FontSize="16" FontWeight="SemiBold" VerticalAlignment="Center"/></StackPanel>
+    <Border Style="{StaticResource Card}" Padding="12">
+     <StackPanel>
+    <Grid>
+     <TextBox x:Name="ExcludedPathsBox" Text="{Binding ExcludedPaths,UpdateSourceTrigger=PropertyChanged}" AcceptsReturn="True" Height="96" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto" TextWrapping="NoWrap" AutomationProperties.Name="{DynamicResource ExcludedApps}"/>
+     <TextBlock Text="{DynamicResource ExcludedPathExample}" Foreground="{DynamicResource Muted}" Margin="11,8,22,0" VerticalAlignment="Top" IsHitTestVisible="False"><TextBlock.Style><Style TargetType="TextBlock"><Setter Property="Visibility" Value="Collapsed"/><Style.Triggers><MultiDataTrigger><MultiDataTrigger.Conditions><Condition Binding="{Binding Text,ElementName=ExcludedPathsBox}" Value=""/><Condition Binding="{Binding IsKeyboardFocusWithin,ElementName=ExcludedPathsBox}" Value="False"/></MultiDataTrigger.Conditions><Setter Property="Visibility" Value="Visible"/></MultiDataTrigger></Style.Triggers></Style></TextBlock.Style></TextBlock>
+    </Grid>
+    <TextBlock Text="{DynamicResource ExcludedAppsHelp}" Style="{StaticResource Caption}" Margin="0,8,0,8"/>
+     </StackPanel>
+    </Border>
+
+    </StackPanel>
+      <StackPanel Tag="about" Margin="0,16,0,0">
+       <Path x:Name="AboutLogo" Data="{StaticResource BrandWordmark}" Fill="{DynamicResource Ink}" Stretch="Uniform" Width="190" Height="42" HorizontalAlignment="Left" AutomationProperties.Name="Lethen" ToolTipService.ShowDuration="5000">
+        <Path.ToolTip>
+         <ToolTip><TextBlock TextWrapping="Wrap" MaxWidth="310"><Run Text="{DynamicResource AboutWish}"/><Run Text=" ♥" FontFamily="Segoe UI Symbol" Foreground="{DynamicResource Accent}"/></TextBlock></ToolTip>
+        </Path.ToolTip>
+       </Path>
+       <TextBlock x:Name="AppVersionText" Style="{StaticResource Caption}" Margin="0,8,0,20"/>
+       <TextBlock Text="{DynamicResource AboutDescription}" TextWrapping="Wrap" Margin="0,0,0,16"/>
+       <Button Tag="{StaticResource IconRefresh}" ContentTemplate="{StaticResource SettingsActionContent}" x:Name="CheckUpdateButton" Content="{DynamicResource UpdateCheck}" Click="CheckUpdate_Click" HorizontalAlignment="Left"/>
+       <TextBlock x:Name="UpdateStatus" Style="{StaticResource Caption}" TextWrapping="Wrap" Margin="0,6,0,0" AutomationProperties.LiveSetting="Polite"/>
+       <Button Tag="{StaticResource IconDownload}" ContentTemplate="{StaticResource SettingsActionContent}" x:Name="DownloadUpdateButton" Content="{DynamicResource UpdateDownload}" Click="DownloadUpdate_Click" Visibility="Collapsed" HorizontalAlignment="Left"/>
+       <Button Tag="{StaticResource IconReleases}" ContentTemplate="{StaticResource SettingsActionContent}" x:Name="OpenReleasesButton" Content="{DynamicResource UpdateOpenReleases}" Click="OpenReleases_Click" Visibility="Collapsed" HorizontalAlignment="Left" Margin="0,8,0,0"/>
+       <TextBlock x:Name="UpdateHelp" Text="{DynamicResource UpdateInstructions}" Visibility="Collapsed" Style="{StaticResource Caption}" TextWrapping="Wrap" Margin="0,6,0,0"/>
+       <Button Click="OpenProgramFolder_Click" HorizontalAlignment="Left" Margin="0,8,0,0" AutomationProperties.Name="{DynamicResource AboutOpenFolder}"><StackPanel Orientation="Horizontal"><Path Data="{StaticResource IconOpenFolder}" Style="{StaticResource VectorIcon}" Margin="0,0,8,0"/><TextBlock Text="{DynamicResource AboutOpenFolder}"/></StackPanel></Button>
+       <Separator Margin="0,12"/>
+       <Button Tag="{StaticResource GitHubMark}" ContentTemplate="{StaticResource SettingsActionContent}" Content="GitHub • Dmitry Horizon" Click="OpenRepository_Click" HorizontalAlignment="Left"/>
+       <TextBlock Text="{DynamicResource AboutLicenses}" Style="{StaticResource Caption}" Margin="0,16,0,0"/>
+      </StackPanel>
+     </StackPanel></ScrollViewer>
+     <TextBlock x:Name="SettingsNoResults" Text="{DynamicResource SettingsNoResults}" Style="{StaticResource MutedText}" Visibility="Collapsed" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+    </Grid>
+    <StackPanel Grid.Row="2" Margin="0,12,10,0"><TextBlock Text="{Binding Message}" Style="{StaticResource Caption}" Margin="0,0,0,6"/><Button Content="{DynamicResource CloseDetails}" Click="Close_Click" HorizontalAlignment="Right" MinWidth="100"/></StackPanel>
+   </Grid>
+  </Grid>
+  <Grid x:Name="RemoveVoiceOverlay" Grid.Row="1" Background="#66000000" Visibility="Collapsed" Panel.ZIndex="11" KeyboardNavigation.TabNavigation="Cycle">
+   <Border x:Name="RemoveVoiceSurface" Style="{StaticResource DialogCard}" Padding="24" Margin="50" VerticalAlignment="Center"><StackPanel>
+    <DockPanel><Button DockPanel.Dock="Right" Style="{StaticResource QuickCloseButton}" Click="CancelDeleteVoice_Click" ToolTip="{DynamicResource CloseWindow}" AutomationProperties.Name="{DynamicResource CloseWindow}"><Path Data="{StaticResource IconClose}" Style="{StaticResource VectorIcon}"/></Button><TextBlock Text="{DynamicResource VoiceRemove}" FontSize="20" FontWeight="SemiBold" VerticalAlignment="Center"/></DockPanel>
+    <TextBlock Text="{DynamicResource VoiceRemoveConfirm}" TextWrapping="Wrap" Margin="0,14,0,20"/>
+    <StackPanel Orientation="Horizontal" HorizontalAlignment="Right"><Button Tag="{StaticResource IconClose}" ContentTemplate="{StaticResource SettingsActionContent}" x:Name="CancelRemoveVoiceButton" Content="{DynamicResource Cancel}" Click="CancelDeleteVoice_Click" Margin="0,0,8,0"/><Button Tag="{StaticResource IconDelete}" ContentTemplate="{StaticResource SettingsActionContent}" Content="{DynamicResource VoiceRemove}" Click="ConfirmDeleteVoice_Click" Style="{StaticResource PrimaryButton}"/></StackPanel>
+   </StackPanel></Border>
+  </Grid>
+  <Grid x:Name="HotkeyRecorderOverlay" Grid.Row="1" Background="#66000000" Visibility="Collapsed" Panel.ZIndex="10" KeyboardNavigation.TabNavigation="Cycle" PreviewKeyDown="ShortcutRecorder_PreviewKeyDown" PreviewKeyUp="ShortcutRecorder_PreviewKeyUp">
+   <Border x:Name="RecorderPanel" Style="{StaticResource DialogCard}" Padding="24" Margin="20" VerticalAlignment="Center" Focusable="True">
+    <StackPanel>
+     <DockPanel><Button DockPanel.Dock="Right" Style="{StaticResource QuickCloseButton}" Click="CancelShortcut_Click" ToolTip="{DynamicResource CloseWindow}" AutomationProperties.Name="{DynamicResource CloseWindow}"><Path Data="{StaticResource IconClose}" Style="{StaticResource VectorIcon}"/></Button><TextBlock Text="{DynamicResource ShortcutCaptureTitle}" FontSize="20" FontWeight="SemiBold" VerticalAlignment="Center"/></DockPanel>
+     <TextBlock Text="{DynamicResource ShortcutCaptureHelp}" TextWrapping="Wrap" Margin="0,8,0,16" Foreground="{DynamicResource Muted}"/>
+     <WrapPanel HorizontalAlignment="Center" Margin="0,0,0,8"><ToggleButton x:Name="RecordWin" Content="Win" Click="RecorderModifier_Click" Padding="9,4" Margin="3"/><ToggleButton x:Name="RecordControl" Content="Ctrl" Click="RecorderModifier_Click" Padding="9,4" Margin="3"/><ToggleButton x:Name="RecordAlt" Content="Alt" Click="RecorderModifier_Click" Padding="9,4" Margin="3"/><ToggleButton x:Name="RecordShift" Content="Shift" Click="RecorderModifier_Click" Padding="9,4" Margin="3"/></WrapPanel>
+     <ItemsControl x:Name="HotkeyChips" HorizontalAlignment="Center" Margin="0,8,0,14"><ItemsControl.ItemsPanel><ItemsPanelTemplate><WrapPanel/></ItemsPanelTemplate></ItemsControl.ItemsPanel><ItemsControl.ItemTemplate><DataTemplate><Border Background="{DynamicResource Surface}" BorderBrush="{DynamicResource Border}" BorderThickness="1" CornerRadius="6" Padding="12,10" Margin="3"><TextBlock Text="{Binding}" FontWeight="SemiBold" FontSize="18"/></Border></DataTemplate></ItemsControl.ItemTemplate></ItemsControl>
+     <WrapPanel HorizontalAlignment="Center"><Button Tag="{StaticResource IconReset}" ContentTemplate="{StaticResource SettingsActionContent}" Content="{DynamicResource ShortcutReset}" Click="ResetShortcut_Click" Margin="0,0,8,0"/><Button Tag="{StaticResource IconClearAction}" ContentTemplate="{StaticResource SettingsActionContent}" Content="{DynamicResource ShortcutClear}" Click="ClearShortcut_Click"/></WrapPanel>
+     <TextBlock Text="{DynamicResource ShortcutWindowsNotice}" TextWrapping="Wrap" FontSize="11" Foreground="{DynamicResource Muted}" Margin="0,18,0,0"/>
+     <TextBlock x:Name="ShortcutAltWarning" Text="{DynamicResource ShortcutAltNotice}" TextWrapping="Wrap" FontSize="11" Foreground="{DynamicResource Muted}" Margin="0,8,0,0" Visibility="Collapsed"/>
+     <TextBlock x:Name="ShortcutCaptureStatus" TextWrapping="Wrap" Foreground="{DynamicResource Muted}" Margin="0,8,0,0"/>
+     <WrapPanel HorizontalAlignment="Right" Margin="0,20,0,0"><Button Tag="{StaticResource IconCheck}" ContentTemplate="{StaticResource SettingsActionContent}" x:Name="SaveShortcutButton" Content="{DynamicResource SaveEditedText}" Click="SaveShortcut_Click" Margin="0,0,8,0"/><Button Tag="{StaticResource IconClose}" ContentTemplate="{StaticResource SettingsActionContent}" Content="{DynamicResource Cancel}" Click="CancelShortcut_Click"/></WrapPanel>
+    </StackPanel>
+   </Border>
+  </Grid>
+ </Grid>
+</Window>
+
+
+
+
+

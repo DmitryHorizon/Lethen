@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType><TargetFramework>net10.0-windows</TargetFramework><UseWPF>true</UseWPF>
+    <AssemblyName>Lethen</AssemblyName><RootNamespace>Lethen.App</RootNamespace>
+    <Version>1.0.1</Version><ApplicationIcon>Assets/Lethen.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <InternalsVisibleTo Include="Lethen.App.Tests" />
+    <PackageReference Include="Whisper.net" Version="1.9.1" />
+    <PackageDownload Include="org.k2fsa.sherpa.onnx" Version="[1.13.8]" />
+    <Reference Include="sherpa-onnx"><HintPath>$(NuGetPackageRoot)/org.k2fsa.sherpa.onnx/1.13.8/lib/net10.0/sherpa-onnx.dll</HintPath></Reference>
+    <ProjectReference Include="../Lethen.Core/Lethen.Core.csproj" />
+    <ProjectReference Include="../Lethen.Windows/Lethen.Windows.csproj" />
+    <ProjectReference Include="../Lethen.Storage/Lethen.Storage.csproj" />
+    <Resource Include="Assets/Lethen.ico" />
+    <Resource Include="Assets/Cursors/grabbing.cur" />
+    <EmbeddedResource Include="../../assets/licenses/GigaAM-MIT.txt" LogicalName="Lethen.VoiceLicenses.GigaAM-MIT.txt" />
+    <EmbeddedResource Include="../../assets/licenses/sherpa-onnx-Apache-2.0.txt" LogicalName="Lethen.VoiceLicenses.sherpa-onnx-Apache-2.0.txt" />
+    <EmbeddedResource Include="../../assets/licenses/ONNX-Runtime-MIT.txt" LogicalName="Lethen.VoiceLicenses.ONNX-Runtime-MIT.txt" />
+    <EmbeddedResource Include="../../assets/licenses/ONNX-Runtime-ThirdPartyNotices.txt" LogicalName="Lethen.VoiceLicenses.ONNX-Runtime-ThirdPartyNotices.txt" />
+    <EmbeddedResource Include="../../assets/licenses/Whisper-model-MIT.txt" LogicalName="Lethen.VoiceLicenses.Whisper-model-MIT.txt" />
+    <EmbeddedResource Include="../../assets/licenses/whisper.cpp-MIT.txt" LogicalName="Lethen.VoiceLicenses.whisper.cpp-MIT.txt" />
+    <EmbeddedResource Include="../../assets/licenses/Whisper.net-MIT.txt" LogicalName="Lethen.VoiceLicenses.Whisper.net-MIT.txt" />
+    <Resource Include="Assets/Emoji/*.png;Assets/Emoji/catalog.json;Assets/Symbols/catalog.json" />
+    <None Include="../../assets/licenses/*" Link="licenses/%(Filename)%(Extension)" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+    <None Include="../../LICENSE" Link="LICENSE" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+    <None Include="../../README.md" Link="README.md" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+    <None Include="../../THIRD_PARTY_NOTICES.md" Link="THIRD_PARTY_NOTICES.md" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+    <None Update="Assets/Tray.ico" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+    <None Update="Assets/Lethen.ico" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" ExcludeFromSingleFile="true" />
+  </ItemGroup>
+</Project>
+
+
+
+
+

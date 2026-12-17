@@ -1,0 +1,44 @@
+<Window x:Class="Lethen.App.Views.QuickWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:views="clr-namespace:Lethen.App.Views" xmlns:behavior="clr-namespace:Lethen.App.Services" xmlns:shell="clr-namespace:System.Windows.Shell;assembly=PresentationFramework" Title="Lethen · Quick View" Width="380" Height="520" MinWidth="320" MinHeight="360" ShowInTaskbar="False" ShowActivated="False" Topmost="True" WindowStyle="None" ResizeMode="CanResize">
+ <Window.Resources><BooleanToVisibilityConverter x:Key="QuickBoolVisibility"/>
+ <Style x:Key="QuickHistoryItem" TargetType="ListBoxItem" BasedOn="{StaticResource HistoryListItem}"><Setter Property="Padding" Value="0"/><Style.Triggers><Trigger Property="IsSelected" Value="True"><Setter Property="BorderBrush" Value="{DynamicResource Ink}"/></Trigger></Style.Triggers></Style></Window.Resources>
+ <shell:WindowChrome.WindowChrome><shell:WindowChrome CaptionHeight="36" ResizeBorderThickness="5" GlassFrameThickness="0" CornerRadius="0"/></shell:WindowChrome.WindowChrome>
+  <Grid Margin="16,6,16,16"><Grid.RowDefinitions><RowDefinition Height="32"/><RowDefinition Height="42"/><RowDefinition Height="Auto"/><RowDefinition Height="*"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+   <DockPanel>
+    <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" Margin="0,0,-4,0" shell:WindowChrome.IsHitTestVisibleInChrome="True">
+     <Button Style="{StaticResource IconButton}" Command="{Binding OpenLibrary}" ToolTip="{DynamicResource Library}" AutomationProperties.Name="{DynamicResource Library}"><Path Data="{StaticResource IconLibrary}" Style="{StaticResource VectorIcon}"/></Button>
+     <Button Style="{StaticResource IconButton}" Command="{Binding OpenSettings}" ToolTip="{DynamicResource Settings}" AutomationProperties.Name="{DynamicResource Settings}"><Path Data="{StaticResource IconSettings}" Style="{StaticResource VectorIcon}"/></Button>
+     <Button Style="{StaticResource QuickCloseButton}" Width="28" Height="28" Click="Close_Click" ToolTip="{DynamicResource CloseWindow}" AutomationProperties.Name="{DynamicResource CloseWindow}"><Path Data="{StaticResource IconClose}" Style="{StaticResource VectorIcon}"/></Button>
+    </StackPanel>
+    <Path Data="{StaticResource BrandText}" Fill="{DynamicResource Ink}" Stretch="Uniform" Width="94" Height="20" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+   </DockPanel>
+   <DockPanel Grid.Row="1" Margin="0,3,0,3">
+    <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" Margin="6,0,0,0">
+     <Button Style="{StaticResource ModuleTabButton}" Tag="{Binding Symbols.IsEmojiActive}" Command="{Binding Symbols.OpenEmoji}" Visibility="{Binding Symbols.EmojiEnabled,Converter={StaticResource QuickBoolVisibility}}" ToolTip="{DynamicResource EmojiTab}" AutomationProperties.Name="{DynamicResource EmojiTab}"><Path Data="{StaticResource IconEmoji}" Style="{StaticResource VectorIcon}" Stretch="Uniform"/></Button><Button Style="{StaticResource ModuleTabButton}" Tag="{Binding Symbols.IsSymbolsActive}" Command="{Binding Symbols.OpenSymbols}" Visibility="{Binding Symbols.SymbolsEnabled,Converter={StaticResource QuickBoolVisibility}}" ToolTip="{DynamicResource SymbolsTab}" AutomationProperties.Name="{DynamicResource SymbolsTab}"><Path Data="{StaticResource IconSymbols}" Style="{StaticResource VectorIcon}" Stretch="Uniform"/></Button>
+     
+    </StackPanel>
+    <Grid>
+     <TextBox x:Name="SearchBox" Text="{Binding Query,UpdateSourceTrigger=PropertyChanged}" AutomationProperties.Name="{Binding SearchPrompt}" ToolTip="{Binding SearchPrompt}" FontSize="13" Padding="8,2" MinHeight="34" VerticalContentAlignment="Center"/>
+     <TextBlock Text="{Binding SearchPrompt}" TextWrapping="NoWrap" TextTrimming="CharacterEllipsis" Foreground="{DynamicResource Muted}" FontSize="13" Margin="9,0" VerticalAlignment="Center" IsHitTestVisible="False">
+      <TextBlock.Style><Style TargetType="TextBlock"><Setter Property="Visibility" Value="Collapsed"/><Style.Triggers><MultiDataTrigger><MultiDataTrigger.Conditions><Condition Binding="{Binding Text,ElementName=SearchBox}" Value=""/><Condition Binding="{Binding IsKeyboardFocusWithin,ElementName=SearchBox}" Value="False"/></MultiDataTrigger.Conditions><Setter Property="Visibility" Value="Visible"/></MultiDataTrigger></Style.Triggers></Style></TextBlock.Style>
+     </TextBlock>
+    </Grid>
+   </DockPanel>
+   <DockPanel Grid.Row="2" Margin="2,4,0,6" Visibility="{Binding IsHistoryVisible,Converter={StaticResource QuickBoolVisibility}}">
+    <Button x:Name="ClearAllButton" DockPanel.Dock="Right" Content="{DynamicResource ClearAll}" Command="{Binding Clear}" Padding="8,4" ToolTip="{DynamicResource ClearHistory}" AutomationProperties.Name="{DynamicResource ClearAll}">
+     <Button.Style><Style TargetType="Button" BasedOn="{StaticResource PrimaryButton}"><Setter Property="Visibility" Value="Visible"/><Style.Triggers><DataTrigger Binding="{Binding HasClearableItems}" Value="False"><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></Button.Style>
+    </Button>
+    <TextBlock Text="{DynamicResource HistoryTab}" Style="{StaticResource Caption}" VerticalAlignment="Center"/>
+   </DockPanel>
+   <Grid Grid.Row="3" Visibility="{Binding IsHistoryVisible,Converter={StaticResource QuickBoolVisibility}}">
+    <ListBox x:Name="HistoryList" Margin="0,0,-12,0" Style="{StaticResource HistoryList}" behavior:SmoothScrollBehavior.Enabled="True" ItemsSource="{Binding Items}" SelectedItem="{Binding Selected}" ItemTemplate="{StaticResource HistoryCardTemplate}" ItemContainerStyle="{StaticResource QuickHistoryItem}" HorizontalContentAlignment="Stretch" Background="Transparent" BorderThickness="0" ScrollViewer.HorizontalScrollBarVisibility="Disabled" ScrollViewer.CanContentScroll="True" VirtualizingPanel.IsVirtualizing="True" VirtualizingPanel.VirtualizationMode="Recycling" VirtualizingPanel.ScrollUnit="Pixel" PreviewMouseLeftButtonDown="HistoryList_PreviewMouseLeftButtonDown"/>
+    <TextBlock Text="{DynamicResource EmptyHistory}" TextAlignment="Center" VerticalAlignment="Center" Margin="20" IsHitTestVisible="False"><TextBlock.Style><Style TargetType="TextBlock" BasedOn="{StaticResource MutedText}"><Setter Property="Visibility" Value="Collapsed"/><Style.Triggers><DataTrigger Binding="{Binding IsEmpty}" Value="True"><Setter Property="Visibility" Value="Visible"/></DataTrigger></Style.Triggers></Style></TextBlock.Style></TextBlock>
+   </Grid>
+   <views:SymbolPanel x:Name="LocalSymbolPanel" Grid.Row="3" DataContext="{Binding Symbols}" Visibility="{Binding IsOpen,Converter={StaticResource QuickBoolVisibility}}"/>
+   <TextBlock Grid.Row="4" Text="{Binding QuickPasteMessage}" FontSize="11" Foreground="{DynamicResource Ink}" TextWrapping="Wrap" Margin="2,8,2,0" AutomationProperties.LiveSetting="Polite">
+    <TextBlock.Style><Style TargetType="TextBlock"><Setter Property="Visibility" Value="Visible"/><Style.Triggers><DataTrigger Binding="{Binding QuickPasteMessage}" Value=""><Setter Property="Visibility" Value="Collapsed"/></DataTrigger></Style.Triggers></Style></TextBlock.Style>
+   </TextBlock>
+  </Grid>
+</Window>
+
+
+
