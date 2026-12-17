@@ -6,7 +6,7 @@
 
 **Portable clipboard manager for Windows 11 x64.** Save what you copy, find it when you need it, and paste it back into the app you’re using.
 
-[**Download Lethen 1.0.0 for Windows**](https://github.com/DmitryHorizon/Lethen/releases/download/v1.0.0/Lethen-1.0.0-portable-win-x64.zip) · [Release notes](https://github.com/DmitryHorizon/Lethen/releases/tag/v1.0.0) · [Report an issue](https://github.com/DmitryHorizon/Lethen/issues)
+[**Download Lethen 1.0.1 for Windows**](https://github.com/DmitryHorizon/Lethen/releases/download/v1.0.1/Lethen-1.0.1-portable-win-x64.zip) · [Release notes](https://github.com/DmitryHorizon/Lethen/releases/tag/v1.0.1) · [Report an issue](https://github.com/DmitryHorizon/Lethen/issues)
 
 ## Features
 
@@ -48,12 +48,12 @@ Clipboard history stays on your device. OCR and dictation run locally after you 
 
 ## Get started
 
-1. Download the [portable ZIP](https://github.com/DmitryHorizon/Lethen/releases/download/v1.0.0/Lethen-1.0.0-portable-win-x64.zip) and extract it to a writable folder.
+1. Download the [portable ZIP](https://github.com/DmitryHorizon/Lethen/releases/download/v1.0.1/Lethen-1.0.1-portable-win-x64.zip) and extract it to a writable folder.
 2. Run **Lethen.exe**. The .NET runtime is included.
 3. Press **Ctrl + Alt + V** to open Quick View. You can change shortcuts and choose a light, dark, or acrylic theme in Settings.
 
 **Upgrading?** Exit Lethen from the system tray and back up the entire program folder. Extract the new archive over the program files, keeping `Data`, `Modules`, `Profiles`, and `settings.json`. To roll back, restore the full backup.
 
-[Source archive](https://github.com/DmitryHorizon/Lethen/releases/download/v1.0.0/Lethen-1.0.0-source.zip) · [SHA-256 checksums](https://github.com/DmitryHorizon/Lethen/releases/download/v1.0.0/Lethen-1.0.0-SHA256SUMS.txt) · [All releases](https://github.com/DmitryHorizon/Lethen/releases)
+[Source archive](https://github.com/DmitryHorizon/Lethen/releases/download/v1.0.1/Lethen-1.0.1-source.zip) · [SHA-256 checksums](https://github.com/DmitryHorizon/Lethen/releases/download/v1.0.1/Lethen-1.0.1-SHA256SUMS.txt) · [All releases](https://github.com/DmitryHorizon/Lethen/releases)
 
 **MIT · Copyright (c) 2026 Dmitry Horizon.** Third-party licenses are distributed with the app and its modules.
